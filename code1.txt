@@ -102,7 +102,7 @@ campaignTrail_temp.candidate_json = [
             "state": "Florida",
             "priority": 3,
             "description": "<p><hr><b>Is this even real? Am I just a figment of my own imagination, watching myself doing these worthless acts? </b> Everything, just falling to ash in the entirety of my life?  I've died, and this is me crossing the River Styx into the Underworld. It all makes sense. His hideous, bulging parasite has done nothing but leech on him for the past few years. But this parasite demands him to keep going. And going. And going until he gets what he wants. However, there is a method to this insanity; this utter and complete madness.  With the illegal Mexicans crossing into the border, them and the rapists, them and all the illegals flooding this country. They don't want me. I'm done. All from being the funny guy who gives you job tips to nothing but an insufferable, hated piece of living flesh. What other explanation could there be..? None. Nothing. You're nothing but a loser. You must win. to tell America you care about nothing but yourself and yourself only. These fools won't understand you are the modern Sisyphus. This period of eternal torment is coming to an end soon, and I'm the one who will help you. I'm your parasite.\n",
-            "color_hex": "#720a8f",
+            "color_hex": "#e8952a",
             "secondary_color_hex": "#FFFFC0",
             "is_active": 1,
             "image_url": "https://i.postimg.cc/GhMPkfsN/trumpidumpy.png",
