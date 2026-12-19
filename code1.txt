@@ -314,7 +314,7 @@ jet_data = {
     "innerWindowColor": "#af88b9",
     "bannerImageUrl": "https://i.postimg.cc/jdBgrR9q/MConverter-eu-10101-(2).gif",
     "backgroundImageUrl": "https://i.postimg.cc/449M2LmW/b3800b27-568c-4988-9e69-25bbd5717f39-570.jpg",
-    "endingTextColor": "#000000",
+    "endingTextColor": "#FFFFFF",
     "customQuote": "\"In the beginning, God created the heavens and the earth.\"",
     "gameTitle": "Genesis 1:1"
 }
@@ -351,10 +351,10 @@ document.getElementById("header").src = "https://i.postimg.cc/jdBgrR9q/MConverte
 document.body.background = "https://i.postimg.cc/449M2LmW/b3800b27-568c-4988-9e69-25bbd5717f39-570.jpg";
 
 
-document.head.innerHTML += "<style>#results_container {color:#000000;} .inner_window_w_desc {background-color:#af88b9!important;}</style>";
+document.head.innerHTML += "<style>#results_container {color:#FFFFFF;} .inner_window_w_desc {background-color:#af88b9!important;}</style>";
 
 
-document.head.innerHTML += "<style>.campaign_trail_start_emphasis {background-color:#af88b9;} #overall_result h3, #state_info h3, #state_result h3 {background-color:#703d70; color:#FFFFFF;} .inner_window_question h3, .overlay_window h3 {background-color:#2e1233; color:#FFFFFF;} #overall_result, #state_info, #state_result {background-color:#F8F8F8; color:#000000;} #overall_result_container, #state_result_container {background-color:#100102;} #menu_container {background-color:#100102!important;} #map_container {background-color:#F8F8F8;}</style>";
+document.head.innerHTML += "<style>.campaign_trail_start_emphasis {background-color:#af88b9;} #overall_result h3, #state_info h3, #state_result h3 {background-color:#703d70; color:#FFFFFF;} .inner_window_question h3, .overlay_window h3 {background-color:#2e1233; color:#FFFFFF;} #overall_result, #state_info, #state_result {background-color:#efe6f1; color:#000000;} #overall_result_container, #state_result_container {background-color:#100102;} #menu_container {background-color:#100102!important;} #map_container {background-color:#f4eef6;}</style>";
 
 
 //#endcode
