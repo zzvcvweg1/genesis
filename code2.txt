@@ -3,42 +3,42 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 1200,
         "fields": {
-            "description": "Well Sir, you’ve done it. After a blowout victory in the New York Primary, you are officially the Republican nominee. One teensy weensy problem with this though, <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> has refused to concede. He claims the primaries have been rigged against him, and a walkout seems to be growing in chance. Scott asks you if you plan on stopping the bleeding."
+            "description": "Well, Sir, you’ve done it. After a blowout victory in the New York Primary, you are officially the Republican nominee. One teensy weensy problem with this, though, <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> has refused to concede. He claims the primaries have been rigged against him, and a walkout seems to be growing in likelihood. Scott asks you if you plan on stopping the bleeding."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1201,
         "fields": {
-            "description": "He just doesn’t know when to quit. First, it was fake delegates, then it was the courts, and now, favorite sons. A last minute rule change allows state parties to submit their own slate of delegates for candidates not on the ballot, meaning there are now nearly a dozen names in consideration. We have our work cut out for us."
+            "description": "He just doesn’t know when to quit. First, it was fake delegates, then it was the courts, and now, favorite sons. A last-minute rule change allows state parties to submit their own slate of delegates for candidates not on the ballot, meaning there are now nearly a dozen names in consideration. We have our work cut out for us."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1202,
         "fields": {
-            "description": "As the convention goes off, <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> is expected to give a speech to the RNC. Rumors have persisted that he plans on running as a third party candidate, and his twitter account shows he hasn’t taken his loss well. Still, with the party at stake, you’ve agreed to let him take the podium, if only for unity sake. You watch as he stumbles his way onto stage, and, after the crowd dies down, it speaks."
+            "description": "As the convention goes off, <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> is expected to give a speech to the RNC. Rumors have persisted that he plans on running as a third-party candidate, and his Twitter account shows he hasn’t taken his loss well. Still, with the party at stake, you’ve agreed to let him take the podium, if only for unity's sake. You watch as he stumbles his way onto the stage, and, after the crowd dies down, it speaks."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1203,
         "fields": {
-            "description": "Following <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span>’s third party bid, the RNC has been thrown into chaos. The entire Freedom Caucus has endorsed <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span>, along with ⅓ of the governors and many senators. For this campaign to survive, we need to fight like hell to ensure our numbers remain large enough. You walk up onto stage, the crowd chaotic, jeers and cheers fill the hall. This is it Bill, everything you fought for."
+            "description": "Following <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span>’s third-party bid, the RNC has been thrown into chaos. The entire Freedom Caucus has endorsed <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span>, along with ⅓ of the governors and many senators. For this campaign to survive, we need to fight like hell to ensure our numbers remain large enough. You walk up onto the stage, the crowd chaotic, jeers and cheers fill the hall. This is it, Bill, everything you fought for."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1204,
         "fields": {
-            "description": "As the RNC comes to a close, the delegates have gotten into an open brawl on who the Vice President should be. Your preferred choice, Ben Sasse, has withdrawn from the convention, and a vicious battle has broken out between Pence and Moore. Neither of these candidates excite you, and there are still dozens of delegates up for grabs, and there are draft movements galore, from <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> Jr. to Christie to Norman to Reagan."
+            "description": "As the RNC comes to a close, the delegates have gotten into an open brawl over who the Vice President should be. Your preferred choice, Ben Sasse, has withdrawn from the convention, and a vicious battle has broken out between Pence and Moore. Neither of these candidates excites you, and there are still dozens of delegates up for grabs, and there are draft movements galore, from <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> Jr. to Christie to Norman to Reagan."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1205,
         "fields": {
-            "description": "After everything, your campaign can begin. It only took your pride, dignity, and six packs of newports, but the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Sold everything to be here, still not enough\">Weld</span>/<span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"One of the few Senators to keep their spine\">Flake</span> ticket has been chosen. Journalists begin swarming you as you leave the convention, asking for your comment on your running mate."
+            "description": "After everything, your campaign can begin. It only took your pride, dignity, and six packs of Newport, but the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Sold everything to be here, still not enough\">Weld</span>/<span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"One of the few Senators to keep their spine\">Flake</span> ticket has been chosen. Journalists begin swarming you as you leave the convention, asking for your comment on your running mate."
         }
     },
     {
@@ -80,7 +80,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 1210,
         "fields": {
-            "description": "The ringing in your ears is deafening. In front of you is Tom, Ronna, and a couple businessmen. They explain to you that they want to support your candidacy, but your…policies have made it hard to keep donors in line. They’re doing the best they can to stem the bleeding to <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span>, but they can’t do this alone."
+            "description": "The ringing in your ears is deafening. In front of you are Tom, Ronna, and a couple of businessmen. They explain to you that they want to support your candidacy, but your…policies have made it hard to keep donors in line. They’re doing the best they can to stem the bleeding to <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span>, but they can’t do this alone."
         }
     },
     {
@@ -108,28 +108,28 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 1220,
         "fields": {
-            "description": "The lights are blinding. After everything, the attacks, the criticism, the sleepless nights, you are finally standing in Atlanta, ready to defend your record. You can’t see beyond the moderator, all you can see are four sets of strings extending into the darkness. Soon, yours will begin to move."
+            "description": "The lights are blinding. After everything, the attacks, the criticism, the sleepless nights, you are finally standing in Atlanta, ready to defend your record. You can’t see beyond the moderator; all you can see are four sets of strings extending into the darkness. Soon, yours will begin to move."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1213,
         "fields": {
-            "description": "The drums do not end. Cannon to the left, cannon to the right, the four of you squabble for what feels like an eternity. Soon, the questions begin to fade, and in its place is a verbal fight. You have your chance to unclip your wings, and take your shot at an opponent."
+            "description": "The drums do not end. Cannon to the left, cannon to the right, the four of you squabble for what feels like an eternity. Soon, the questions begin to fade, and in their place is a verbal fight. You have your chance to unclip your wings and take your shot at an opponent."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1217,
         "fields": {
-            "description": "You take a look at your schedule over the next week. You can’t remember the last time you had a day to yourself, but looking at the calendar, you finally have a day where you can breathe. Sadly, your campaign managers claim that we need to appeal to the younger generation, and we should start to flex our large amount of star-power we’ve amassed."
+            "description": "You take a look at your schedule over the next week. You can’t remember the last time you had a day to yourself, but looking at the calendar, you finally have a day when you can breathe. Sadly, your campaign managers claim that we need to appeal to the younger generation, and we should start to flex our large amount of star-power we’ve amassed."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1215,
         "fields": {
-            "description": "You line up next to your three foes in the elevator as it slowly ascends to the debates. Around you are a multitude of things; the smell of marijuana, misery, and sickness. You glance at President <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> as he coughs again…he looks sickly."
+            "description": "You line up next to your three foes in the elevator as it slowly ascends to the debates. Around you is a multitude of things: the smell of marijuana, misery, and sickness. You glance at President <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> as he coughs again…he looks sickly."
         }
     },
     {
@@ -158,7 +158,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1222,
         "fields": {
             "priority": -3,
-            "description": "You’re sitting at some kind of fancy banquet…when did you get here? You don’t remember anything, you don’t even remember who you are. All you can remember is a light and…the debate! You turn on the television quickly, looking at the four men fighting on stage."
+            "description": "You’re sitting at some kind of fancy banquet…when did you get here? You don’t remember anything; you don’t even remember who you are. All you can remember is a light and…the debate! You turn on the television quickly, looking at the four men fighting on stage."
         }
     },
     {
@@ -166,7 +166,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1223,
         "fields": {
             "priority": -2,
-            "description": "Finally, after blood, sweat, and an unquantifiable amount of tears; we’ve reached the end. You walk onto the campaign jet, content with whatever happens. Our final stop."
+            "description": "Finally, after blood, sweat, and an unquantifiable amount of tears, we’ve reached the end. You walk onto the campaign jet, content with whatever happens. Our final stop."
         }
     },
     {
@@ -185,7 +185,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6000,
         "fields": {
             "question": 1200,
-            "description": "Let's take a breath here. I won by quite a lot, and <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span>’s COVID response is certainly lacking. I think meeting with some big guys in the party like McConnell will smooth things over."
+            "description": "Let's take a breath here. I won by quite a lot, and <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span>’s COVID response is certainly lacking. I think meeting with some big guys in the party, like McConnell, will smooth things over."
         }
     },
     {
@@ -209,7 +209,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6003,
         "fields": {
             "question": 1200,
-            "description": "Well I've been one of the strongest supporters of the gays since the 90s, and I hold an...okay relationship with Neocons. Let's kill two birds with one stone and meet with Senator Graham."
+            "description": "Well, I've been one of the strongest supporters of the gays since the 90s, and I hold an...okay relationship with Neocons. Let's kill two birds with one stone and meet with Senator Graham."
         }
     },
     {
@@ -217,7 +217,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6004,
         "fields": {
             "question": 1201,
-            "description": "I understand Abbott remained neutral in the primaries, but he also holds a lot of sway with the southern vote, doesn’t he? I won Texas with over 55% of the vote, his state wants <i>me</i> as the nominee. It’s only right we honor it."
+            "description": "I understand Abbott remained neutral in the primaries, but he also holds a lot of sway with the southern vote, doesn’t he? I won Texas with over 55% of the vote; his state wants <i>me</i> as the nominee. It’s only right we honor it."
         }
     },
     {
@@ -225,7 +225,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6005,
         "fields": {
             "question": 1201,
-            "description": "The Rust Belt was the region I struggled most with, so it only makes sense we try to flip some favorite sons in the area. I think Mike Braun will be the easiest to flip, put up some of our labor policies and offer him some committee positions."
+            "description": "The Rust Belt was the region I struggled most with, so it only makes sense that we try to flip some favorite sons in the area. I think Mike Braun will be the easiest to flip, put up some of our labor policies, and offer him some committee positions."
         }
     },
     {
@@ -233,7 +233,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6006,
         "fields": {
             "question": 1201,
-            "description": "Bob Corker ran a hell of a campaign, and he was able to keep <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> at a standstill in the south! Let’s sit him down, put our cowboy boots on, and show him we need a united front against <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span>."
+            "description": "Bob Corker ran a hell of a campaign, and he was able to keep <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> at a standstill in the South! Let’s sit him down, put our cowboy boots on, and show him we need a united front against <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span>."
         }
     },
     {
@@ -257,7 +257,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6009,
         "fields": {
             "question": 1203,
-            "description": "Let’s start off our speech with a eulogy to those who have died of Covid so far, before giving out our policies. We will stop the spread, keep the economy afloat, and bring decency back to the white house. In an era of attacks on every front, I promise to you all that I will work with all sides to make a better America!"
+            "description": "Let’s start off our speech with a eulogy to those who have died of COVID so far, before giving out our policies. We will stop the spread, keep the economy afloat, and bring decency back to the white house. In an era of attacks on every front, I promise to you all that I will work with all sides to make a better America!"
         }
     },
     {
@@ -273,7 +273,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6011,
         "fields": {
             "question": 1203,
-            "description": "I hate to do it, but to keep the party united, we may need to boost our Conservative platform a bit. We Republicans are for common sense solutions, we want to stop the flow of drugs into our nation, protect the second amendment, and get the government out of our lives! We do not compromise on liberty!"
+            "description": "I hate to do it, but to keep the party united, we may need to boost our Conservative platform a bit. We, Republicans are for common sense solutions; we want to stop the flow of drugs into our nation, protect the Second Amendment, and get the government out of our lives! We do not compromise on liberty!"
         }
     },
     {
@@ -297,7 +297,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6014,
         "fields": {
             "question": 1205,
-            "description": "Jeff <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"One of the few Senators to keep their spine\">Flake</span> is a man adored by both sides of the aisle, and as Senator, he pushed for Immigration Reform, not hate. I’m proud to have him on my ticket."
+            "description": "Jeff <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"One of the few Senators to keep their spine\">Flake</span> is a man adored by both sides of the aisle, and as a Senator, he pushed for Immigration Reform, not hate. I’m proud to have him on my ticket."
         }
     },
     {
@@ -305,7 +305,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6015,
         "fields": {
             "question": 1205,
-            "description": "The thing <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> got right is that we need to drain the swamp, so I supported the man who wanted to ban Congressional Earmarks, opposed hyper-partisan politics, all the while fighting against Americans being nickel and dimed."
+            "description": "The thing <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> got right is that we need to drain the swamp, so I supported the man who wanted to ban Congressional Earmarks, opposed hyper-partisan politics, all the while fighting against Americans being nickel-and-dimed."
         }
     },
     {
@@ -313,7 +313,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6016,
         "fields": {
             "question": 1205,
-            "description": "We’re walking off a cliff right now, and Jeff <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"One of the few Senators to keep their spine\">Flake</span> as Senator was one of the only people who wanted to put guard rails up. He’s a strict constitutionalist and a small government conservative, and together we’ll stop the rise of big government."
+            "description": "We’re walking off a cliff right now, and Jeff <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"One of the few Senators to keep their spine\">Flake</span> as Senator was one of the only people who wanted to put guardrails up. He’s a strict constitutionalist and a small government conservative, and together we’ll stop the rise of big government."
         }
     },
     {
@@ -321,7 +321,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6017,
         "fields": {
             "question": 1205,
-            "description": "America is in the middle of a global pandemic, so I went with the guy who wanted to help end our foreign entanglements and needless wars. Jeff <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"One of the few Senators to keep their spine\">Flake</span> and I agree we can’t shut out the world, we need to expand our presence."
+            "description": "America is in the middle of a global pandemic, so I went with the guy who wanted to help end our foreign entanglements and needless wars. Jeff <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"One of the few Senators to keep their spine\">Flake</span> and I agree we can’t shut out the world; we need to expand our presence."
         }
     },
     {
@@ -337,7 +337,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6019,
         "fields": {
             "question": 1225,
-            "description": "<span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"DINO, wolf in sheep's clothing\">Manchin</span> is the clear favorite right now, so let's create some discontent on his left flank. He’s pro life, pro-gun, pro-coal, hell, he voted against Obama 70% of the time! <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"DINO, wolf in sheep's clothing\">Manchin</span> is nothing more than a mini trump. I am the clear sane option."
+            "description": "<span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"DINO, wolf in sheep's clothing\">Manchin</span> is the clear favorite right now, so let's create some discontent on his left flank. He’s pro-life, pro-gun, pro-coal, hell, he voted against Obama 70% of the time! <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"DINO, wolf in sheep's clothing\">Manchin</span> is nothing more than a mini Trump. I am the clear, sane option."
         }
     },
     {
@@ -345,7 +345,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6020,
         "fields": {
             "question": 1225,
-            "description": "<span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The reason we are in this mess\">Walker</span> is a ticking time-bomb just waiting to explode. He says he’s an independent, but he ran as a republican multiple times. He knows climate change is human–made, but he continuously insists on drilling. You can’t have it both ways Bill!"
+            "description": "<span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The reason we are in this mess\">Walker</span> is a ticking time-bomb just waiting to explode. He says he’s an independent, but he ran as a republican multiple times. He knows climate change is human–made, but he continuously insists on drilling. You can’t have it both ways, Bill!"
         }
     },
     {
@@ -353,7 +353,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6021,
         "fields": {
             "question": 1225,
-            "description": "Personally, I’d like to keep this campaign more on the positive side. A lot of voters still don’t know who I am, so I think it’s better if we try to define ourselves early on. We’re a liberal republican committed to bringing trust back to washington"
+            "description": "Personally, I’d like to keep this campaign more on the positive side. A lot of voters still don’t know who I am, so I think it’s better if we try to define ourselves early on. We’re a liberal republican committed to bringing trust back to Washington"
         }
     },
     {
@@ -361,7 +361,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6022,
         "fields": {
             "question": 1206,
-            "description": "Enough is Enough. I’m not going to kill someone’s grandma to get elected, and if I drop in the polls, so be it. I want a complete suspension of our rallies, and I want to see our campaign make donations to hospitals and communities to help stop the spread, we’re all in this together."
+            "description": "Enough is Enough. I’m not going to kill someone’s grandma to get elected, and if I drop in the polls, so be it. I want a complete suspension of our rallies, and I want to see our campaign make donations to hospitals and communities to help stop the spread. We’re all in this together."
         }
     },
     {
@@ -377,7 +377,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6024,
         "fields": {
             "question": 1206,
-            "description": "God damn it, if we want a chance of winning, we need to be out there meeting with people. I know this is going to hurt our reputation a bit, but we need to continue our rallies like normal, we can’t afford to lose ground."
+            "description": "God damn it, if we want a chance of winning, we need to be out there meeting with people. I know this is going to hurt our reputation a bit, but we need to continue our rallies like normal; we can’t afford to lose ground."
         }
     },
     {
@@ -385,7 +385,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6025,
         "fields": {
             "question": 1206,
-            "description": "I’ve been reading up a bit, and it sounds to me that drive-in rallies are the best way to go. They get our message out there, they don’t risk killing someone's grandma, and it’ll save us a lot of money on booking large venues"
+            "description": "I’ve been reading up a bit, and it sounds to me that drive-in rallies are the best way to go. They get our message out there; they don’t risk killing someone's grandma, and it’ll save us a lot of money on booking large venues"
         }
     },
     {
@@ -417,7 +417,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6029,
         "fields": {
             "question": 1216,
-            "description": "I really fail to see how this matters in our current political climate. This is a nothing-burger and the press knows it. We’re going to continue our campaign like normal, and they can piss off…take the last part off the record."
+            "description": "I really fail to see how this matters in our current political climate. This is a nothing-burger, and the press knows it. We’re going to continue our campaign like normal, and they can piss off…take the last part off the record."
         }
     },
     {
@@ -441,7 +441,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6032,
         "fields": {
             "question": 1209,
-            "description": "Look, the last twenty years we’ve been bombing cities from here to timbuktu. Day one, I will end our needless invasion of Syria, and we’ll stop sticking our head in the sand across the middle east. It’s about time we give peace a try."
+            "description": "Look, the last twenty years we’ve been bombing cities from here to Timbuktu. Day one, I will end our needless invasion of Syria, and we’ll stop sticking our heads in the sand across the Middle East. It’s about time we give peace a try."
         }
     },
     {
@@ -457,7 +457,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6034,
         "fields": {
             "question": 1209,
-            "description": "We’ve focused so much on the Middle East the last twenty years, we’ve completely ignored our goals in Europe! Russia is continuing to threaten our allies, and thinks they can push around Georgia and Ukraine like they’re their puppets!"
+            "description": "We’ve focused so much on the Middle East over the last twenty years; we’ve completely ignored our goals in Europe! Russia is continuing to threaten our allies, and thinks they can push around Georgia and Ukraine like they’re their puppets!"
         }
     },
     {
@@ -489,7 +489,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6038,
         "fields": {
             "question": 1218,
-            "description": "I want us to do a swing through the deep south. Start off in Charleston and Nashville, make our way through Georgia and Florida, and end our tour in Montgomery. <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> is only running in this race for his ego while I’m running to provide true conservative alternatives."
+            "description": "I want us to do a swing through the Deep South. Start off in Charleston and Nashville, make our way through Georgia and Florida, and end our tour in Montgomery. <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> is only running in this race for his ego while I’m running to provide true conservative alternatives."
         }
     },
     {
@@ -497,7 +497,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6039,
         "fields": {
             "question": 1218,
-            "description": "<span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"DINO, wolf in sheep's clothing\">Manchin</span> may be a democrat, but he sounds more like John Kennedy than John F. Kennedy. I want us to hold some rallies across the west and try to drum up some support. Who knows, maybe we can pull off an upset?"
+            "description": "<span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"DINO, wolf in sheep's clothing\">Manchin</span> may be a democrat, but he sounds more like John Kennedy than John F. Kennedy. I want us to hold some rallies across the West and try to drum up some support. Who knows, maybe we can pull off an upset?"
         }
     },
     {
@@ -505,7 +505,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6040,
         "fields": {
             "question": 1218,
-            "description": "After years of neglect and rot, the rust belt has become a shell of its former self. I want to revive our industry and give the workers a fair seat at the table. Let’s swing through the midwest and promote our economic vision for America."
+            "description": "After years of neglect and rot, the Rust Belt has become a shell of its former self. I want to revive our industry and give the workers a fair seat at the table. Let’s swing through the Midwest and promote our economic vision for America."
         }
     },
     {
@@ -513,7 +513,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6041,
         "fields": {
             "question": 1218,
-            "description": "I’m a relatively liberal moderate, and the northeast has been shaky in terms of polling. How about we take a swing through the true north and shore up our base of support. We don’t want any upsets now."
+            "description": "I’m a relatively liberal moderate, and the Northeast has been shaky in terms of polling. How about we take a swing through the true north and shore up our base of support. We don’t want any upsets now."
         }
     },
     {
@@ -521,7 +521,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6042,
         "fields": {
             "question": 1219,
-            "description": "Right now, we need to take inspiration from my good friend George Bush. I think that by cutting taxes on the lowest earners, and raising them on the 1%, we can give relief to the people that need it."
+            "description": "Right now, we need to take inspiration from my good friend George Bush. I think that by cutting taxes on the lowest earners, and raising them on the 1%, we can give relief to the people who need it."
         }
     },
     {
@@ -529,7 +529,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6043,
         "fields": {
             "question": 1219,
-            "description": "My heart breaks every time I see a single mother unable to afford rent, a father working 3 jobs and barely scraping by. I want to see congress pass a $2,000 stimulus package to keep our workers afloat and give much needed aid."
+            "description": "My heart breaks every time I see a single mother unable to afford rent, a father working 3 jobs and barely scraping by. I want to see Congress pass a $2,000 stimulus package to keep our workers afloat and give much-needed aid."
         }
     },
     {
@@ -537,7 +537,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6044,
         "fields": {
             "question": 1219,
-            "description": "I’ve been very disheartened by <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> and Pelosi holding up COVID relief in the house. I think that both parties should come together and truly fight for getting help to those that need it, not playing politics."
+            "description": "I’ve been very disheartened by <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> and Pelosi holding up COVID relief in the House. I think that both parties should come together and truly fight for getting help to those who need it, not playing politics."
         }
     },
     {
@@ -593,7 +593,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6051,
         "fields": {
             "question": 1220,
-            "description": "Right now, to my left is a failed president that couldn’t even win his own primary. To the right, there’s a senator who’s voted with the president 75% of the time. I am the only candidate here who has a proven track record of winning."
+            "description": "Right now, to my left is a failed president who couldn’t even win his own primary. To the right, there’s a senator who’s voted with the president 75% of the time. I am the only candidate here who has a proven track record of winning."
         }
     },
     {
@@ -601,7 +601,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6052,
         "fields": {
             "question": 1220,
-            "description": "Right now, our economy is in the toilet, unemployment has risen, and I speak for many Americans when I say I’m tired of it. I’m tired of seeing grandmas worried about social security, moms working three jobs, dads being laid off in favor of automation. I’m tired."
+            "description": "Right now, our economy is in the toilet, unemployment has risen, and I speak for many Americans when I say I’m tired of it. I’m tired of seeing grandmas worried about Social Security, moms working three jobs, dads being laid off in favor of automation. I’m tired."
         }
     },
     {
@@ -649,7 +649,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6058,
         "fields": {
             "question": 1217,
-            "description": "Republicans have this facade of being a bunch of Grumpy Old People, not in line with the times. I want to break this image and show we can take a joke. Does anyone have Whoopi’s phone number?"
+            "description": "Republicans have this facade of being a bunch of Grumpy Old People, not in line with the times. I want to break this image and show that we can take a joke. Does anyone have Whoopi’s phone number?"
         }
     },
     {
@@ -657,7 +657,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6059,
         "fields": {
             "question": 1217,
-            "description": "Politics is all about looks, it’s about branding. <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> and <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Really doesn't want to be here.\">Nelson</span> both have brands you can recognize a mile away. Why not talk to some musicians and try to get them to make us a hip theme song?"
+            "description": "Politics is all about looks; it’s about branding. <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> and <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Really doesn't want to be here.\">Nelson</span> both have brands you can recognize a mile away. Why not talk to some musicians and try to get them to make us a hip theme song?"
         }
     },
     {
@@ -673,7 +673,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6061,
         "fields": {
             "question": 1212,
-            "description": "Take me sweet beauty."
+            "description": "Take me, sweet beauty."
         }
     },
     {
@@ -697,7 +697,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6064,
         "fields": {
             "question": 1211,
-            "description": "President <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> has done nothing but sit here and whine about losing. He didn’t lose the primary because it was rigged, he lost because he did a bad job! He’s only running because of his ego and pride, trying to spoil the election for Republicans."
+            "description": "President <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> has done nothing but sit here and whine about losing. He didn’t lose the primary because it was rigged; he lost because he did a bad job! He’s only running because of his ego and pride, trying to spoil the election for Republicans."
         }
     },
     {
@@ -713,7 +713,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6066,
         "fields": {
             "question": 1222,
-            "description": "Don’t fail me Jeff; don’t fail me the way my eyes did."
+            "description": "Don’t fail me, Jeff; don’t fail me the way my eyes did."
         }
     },
     {
@@ -745,7 +745,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6070,
         "fields": {
             "question": 1223,
-            "description": "I wish to return home. I have fought a losing battle for over a year now, and I can no longer stand to stare into the hearts of those who have put misguided faith into me. I have lost, and I am okay."
+            "description": "I wish to return home. I have fought a losing battle for over a year now, and I can no longer stand to stare into the hearts of those who have put misguided faith in me. I have lost, and I am okay."
         }
     },
     {
@@ -4672,7 +4672,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1100,
-            "state_multiplier": 0.987576525
+            "state_multiplier": 0.970418391
         }
     },
     {
@@ -4681,7 +4681,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1101,
-            "state_multiplier": 0.971017116
+            "state_multiplier": 0.968348939
         }
     },
     {
@@ -4690,7 +4690,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1102,
-            "state_multiplier": 1.359384891
+            "state_multiplier": 1.356135058
         }
     },
     {
@@ -4699,7 +4699,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1103,
-            "state_multiplier": 1.012856487
+            "state_multiplier": 1.008126503
         }
     },
     {
@@ -4708,7 +4708,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1104,
-            "state_multiplier": 1.683826162
+            "state_multiplier": 1.681995942
         }
     },
     {
@@ -4717,7 +4717,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1105,
-            "state_multiplier": 1.485884231
+            "state_multiplier": 1.483412019
         }
     },
     {
@@ -4726,7 +4726,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1106,
-            "state_multiplier": 1.759983784
+            "state_multiplier": 1.757765413
         }
     },
     {
@@ -4735,7 +4735,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1107,
-            "state_multiplier": 1.415660799
+            "state_multiplier": 1.413554417
         }
     },
     {
@@ -4744,7 +4744,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1108,
-            "state_multiplier": 1.242710969
+            "state_multiplier": 1.239562209
         }
     },
     {
@@ -4753,7 +4753,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1109,
-            "state_multiplier": 1.155150115
+            "state_multiplier": 1.145490046
         }
     },
     {
@@ -4762,7 +4762,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1110,
-            "state_multiplier": 1.380725091
+            "state_multiplier": 1.379657737
         }
     },
     {
@@ -4771,7 +4771,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1111,
-            "state_multiplier": 1.503159997
+            "state_multiplier": 1.497829537
         }
     },
     {
@@ -4780,7 +4780,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1112,
-            "state_multiplier": 1.35586654
+            "state_multiplier": 1.353821429
         }
     },
     {
@@ -4789,7 +4789,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1113,
-            "state_multiplier": 1.285987578
+            "state_multiplier": 1.282332082
         }
     },
     {
@@ -4798,7 +4798,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1114,
-            "state_multiplier": 1.193168153
+            "state_multiplier": 1.190664627
         }
     },
     {
@@ -4807,7 +4807,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1115,
-            "state_multiplier": 1.369892264
+            "state_multiplier": 1.36647579
         }
     },
     {
@@ -4816,7 +4816,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1116,
-            "state_multiplier": 1.00134307
+            "state_multiplier": 0.998229978
         }
     },
     {
@@ -4825,7 +4825,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1117,
-            "state_multiplier": 0.930534206
+            "state_multiplier": 0.919601865
         }
     },
     {
@@ -4834,7 +4834,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1118,
-            "state_multiplier": 1.464399792
+            "state_multiplier": 1.462283749
         }
     },
     {
@@ -4843,7 +4843,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1119,
-            "state_multiplier": 1.788321801
+            "state_multiplier": 1.786645187
         }
     },
     {
@@ -4852,7 +4852,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1120,
-            "state_multiplier": 2.418323753
+            "state_multiplier": 2.416653683
         }
     },
     {
@@ -4861,7 +4861,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1121,
-            "state_multiplier": 1.209280572
+            "state_multiplier": 1.206985949
         }
     },
     {
@@ -4870,7 +4870,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1122,
-            "state_multiplier": 1.304103846
+            "state_multiplier": 1.302237508
         }
     },
     {
@@ -4879,7 +4879,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1123,
-            "state_multiplier": 0.910022228
+            "state_multiplier": 0.897431443
         }
     },
     {
@@ -4888,7 +4888,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1124,
-            "state_multiplier": 1.091963784
+            "state_multiplier": 1.088304636
         }
     },
     {
@@ -4897,7 +4897,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1125,
-            "state_multiplier": 1.274031846
+            "state_multiplier": 1.270695007
         }
     },
     {
@@ -4906,7 +4906,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1126,
-            "state_multiplier": 1.321264217
+            "state_multiplier": 1.317663669
         }
     },
     {
@@ -4915,7 +4915,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1127,
-            "state_multiplier": 1.169776956
+            "state_multiplier": 1.167579494
         }
     },
     {
@@ -4924,7 +4924,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1128,
-            "state_multiplier": 1.64278152
+            "state_multiplier": 1.639865646
         }
     },
     {
@@ -4933,7 +4933,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1129,
-            "state_multiplier": 1.528461385
+            "state_multiplier": 1.526150869
         }
     },
     {
@@ -4942,7 +4942,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1130,
-            "state_multiplier": 1.187465493
+            "state_multiplier": 1.185773997
         }
     },
     {
@@ -4951,7 +4951,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1131,
-            "state_multiplier": 1.527102926
+            "state_multiplier": 1.525195674
         }
     },
     {
@@ -4960,7 +4960,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1132,
-            "state_multiplier": 1.198638135
+            "state_multiplier": 1.195918028
         }
     },
     {
@@ -4969,7 +4969,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1133,
-            "state_multiplier": 1.321624842
+            "state_multiplier": 1.317173809
         }
     },
     {
@@ -4978,7 +4978,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1134,
-            "state_multiplier": 1.2520494
+            "state_multiplier": 1.249102759
         }
     },
     {
@@ -4987,7 +4987,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1135,
-            "state_multiplier": 1.284617918
+            "state_multiplier": 1.280286053
         }
     },
     {
@@ -4996,7 +4996,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1136,
-            "state_multiplier": 1.354626577
+            "state_multiplier": 1.352793744
         }
     },
     {
@@ -5005,7 +5005,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1137,
-            "state_multiplier": 1.240943508
+            "state_multiplier": 1.238370162
         }
     },
     {
@@ -5014,7 +5014,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1138,
-            "state_multiplier": 1.629565923
+            "state_multiplier": 1.627858559
         }
     },
     {
@@ -5023,7 +5023,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1139,
-            "state_multiplier": 1.13597337
+            "state_multiplier": 1.116494835
         }
     },
     {
@@ -5032,7 +5032,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1140,
-            "state_multiplier": 1.320174775
+            "state_multiplier": 1.316490704
         }
     },
     {
@@ -5041,7 +5041,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1141,
-            "state_multiplier": 1.26254032
+            "state_multiplier": 1.256839477
         }
     },
     {
@@ -5050,7 +5050,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1142,
-            "state_multiplier": 1.181522436
+            "state_multiplier": 1.178120111
         }
     },
     {
@@ -5059,7 +5059,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1143,
-            "state_multiplier": 2.02368439
+            "state_multiplier": 2.019028969
         }
     },
     {
@@ -5068,7 +5068,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1144,
-            "state_multiplier": 1.918648374
+            "state_multiplier": 1.917429764
         }
     },
     {
@@ -5077,7 +5077,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1145,
-            "state_multiplier": 1.446535417
+            "state_multiplier": 1.443871048
         }
     },
     {
@@ -5086,7 +5086,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1146,
-            "state_multiplier": 1.493539867
+            "state_multiplier": 1.491719222
         }
     },
     {
@@ -5104,7 +5104,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1148,
-            "state_multiplier": 0.881695478
+            "state_multiplier": 0.879689082
         }
     },
     {
@@ -5113,7 +5113,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1149,
-            "state_multiplier": 1.240114242
+            "state_multiplier": 1.237637424
         }
     },
     {
@@ -5122,7 +5122,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1150,
-            "state_multiplier": 1.633157628
+            "state_multiplier": 1.626351305
         }
     },
     {
@@ -5131,7 +5131,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1151,
-            "state_multiplier": 1.779145476
+            "state_multiplier": 1.777739957
         }
     },
     {
@@ -5140,7 +5140,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1152,
-            "state_multiplier": 1.27718455
+            "state_multiplier": 1.274397251
         }
     },
     {
@@ -5149,7 +5149,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1153,
-            "state_multiplier": 1.316435717
+            "state_multiplier": 1.313132131
         }
     },
     {
@@ -5158,7 +5158,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1154,
-            "state_multiplier": 1.468248009
+            "state_multiplier": 1.465681865
         }
     },
     {
@@ -5167,7 +5167,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 300,
             "state": 1155,
-            "state_multiplier": 1.440125043
+            "state_multiplier": 1.434324169
         }
     },
     {
@@ -5176,7 +5176,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1100,
-            "state_multiplier": 1.568158143
+            "state_multiplier": 1.541509766
         }
     },
     {
@@ -5185,7 +5185,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1101,
-            "state_multiplier": 0.569989017
+            "state_multiplier": 0.567911639
         }
     },
     {
@@ -5194,7 +5194,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1102,
-            "state_multiplier": 1.014239045
+            "state_multiplier": 1.011611887
         }
     },
     {
@@ -5203,7 +5203,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1103,
-            "state_multiplier": 1.798796026
+            "state_multiplier": 1.789460355
         }
     },
     {
@@ -5212,7 +5212,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1104,
-            "state_multiplier": 1.73486077
+            "state_multiplier": 1.73289889
         }
     },
     {
@@ -5221,7 +5221,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1105,
-            "state_multiplier": 1.164092874
+            "state_multiplier": 1.162132052
         }
     },
     {
@@ -5230,7 +5230,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1106,
-            "state_multiplier": 1.455917234
+            "state_multiplier": 1.453886162
         }
     },
     {
@@ -5239,7 +5239,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1107,
-            "state_multiplier": 1.646625046
+            "state_multiplier": 1.643714381
         }
     },
     {
@@ -5248,7 +5248,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1108,
-            "state_multiplier": 1.243776981
+            "state_multiplier": 1.240657389
         }
     },
     {
@@ -5257,7 +5257,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1109,
-            "state_multiplier": 1.299630719
+            "state_multiplier": 1.287977295
         }
     },
     {
@@ -5266,7 +5266,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1110,
-            "state_multiplier": 2.069041347
+            "state_multiplier": 2.067144113
         }
     },
     {
@@ -5275,7 +5275,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1111,
-            "state_multiplier": 0.919083361
+            "state_multiplier": 0.915697402
         }
     },
     {
@@ -5284,7 +5284,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1112,
-            "state_multiplier": 1.609051112
+            "state_multiplier": 1.606225056
         }
     },
     {
@@ -5293,7 +5293,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1113,
-            "state_multiplier": 1.297718131
+            "state_multiplier": 1.29345239
         }
     },
     {
@@ -5302,7 +5302,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1114,
-            "state_multiplier": 1.332952524
+            "state_multiplier": 1.329806333
         }
     },
     {
@@ -5311,7 +5311,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1115,
-            "state_multiplier": 1.210624428
+            "state_multiplier": 1.207292231
         }
     },
     {
@@ -5320,7 +5320,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1116,
-            "state_multiplier": 1.799867122
+            "state_multiplier": 1.79295445
         }
     },
     {
@@ -5329,7 +5329,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1117,
-            "state_multiplier": 1.869703837
+            "state_multiplier": 1.848567796
         }
     },
     {
@@ -5338,7 +5338,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1118,
-            "state_multiplier": 1.193835396
+            "state_multiplier": 1.192069556
         }
     },
     {
@@ -5347,7 +5347,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1119,
-            "state_multiplier": 2.082890748
+            "state_multiplier": 2.080588204
         }
     },
     {
@@ -5356,7 +5356,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1120,
-            "state_multiplier": 1.562375008
+            "state_multiplier": 1.561322283
         }
     },
     {
@@ -5365,7 +5365,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1121,
-            "state_multiplier": 1.398703169
+            "state_multiplier": 1.395595138
         }
     },
     {
@@ -5374,7 +5374,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1122,
-            "state_multiplier": 1.395452741
+            "state_multiplier": 1.393257089
         }
     },
     {
@@ -5383,7 +5383,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1123,
-            "state_multiplier": 1.623736975
+            "state_multiplier": 1.595130962
         }
     },
     {
@@ -5392,7 +5392,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1124,
-            "state_multiplier": 1.320884569
+            "state_multiplier": 1.316297484
         }
     },
     {
@@ -5401,7 +5401,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1125,
-            "state_multiplier": 1.034851735
+            "state_multiplier": 1.032048234
         }
     },
     {
@@ -5410,7 +5410,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1126,
-            "state_multiplier": 1.224944016
+            "state_multiplier": 1.22133346
         }
     },
     {
@@ -5419,7 +5419,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1127,
-            "state_multiplier": 1.288130172
+            "state_multiplier": 1.285422379
         }
     },
     {
@@ -5428,7 +5428,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1128,
-            "state_multiplier": 0.971335192
+            "state_multiplier": 0.96954212
         }
     },
     {
@@ -5437,7 +5437,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1129,
-            "state_multiplier": 1.491238948
+            "state_multiplier": 1.488658966
         }
     },
     {
@@ -5446,7 +5446,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1130,
-            "state_multiplier": 1.441450906
+            "state_multiplier": 1.439156159
         }
     },
     {
@@ -5455,7 +5455,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1131,
-            "state_multiplier": 1.707582506
+            "state_multiplier": 1.705147872
         }
     },
     {
@@ -5464,7 +5464,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1132,
-            "state_multiplier": 1.285923878
+            "state_multiplier": 1.282538952
         }
     },
     {
@@ -5473,7 +5473,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1133,
-            "state_multiplier": 1.228159756
+            "state_multiplier": 1.223607108
         }
     },
     {
@@ -5482,7 +5482,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1134,
-            "state_multiplier": 1.350819754
+            "state_multiplier": 1.347110273
         }
     },
     {
@@ -5491,7 +5491,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1135,
-            "state_multiplier": 1.418509737
+            "state_multiplier": 1.412799501
         }
     },
     {
@@ -5500,7 +5500,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1136,
-            "state_multiplier": 1.358119536
+            "state_multiplier": 1.356273854
         }
     },
     {
@@ -5509,7 +5509,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1137,
-            "state_multiplier": 1.374614673
+            "state_multiplier": 1.371240433
         }
     },
     {
@@ -5518,7 +5518,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1138,
-            "state_multiplier": 1.624015107
+            "state_multiplier": 1.622108441
         }
     },
     {
@@ -5527,7 +5527,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1139,
-            "state_multiplier": 1.323840812
+            "state_multiplier": 1.30860651
         }
     },
     {
@@ -5536,7 +5536,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1140,
-            "state_multiplier": 1.244540945
+            "state_multiplier": 1.240813539
         }
     },
     {
@@ -5545,7 +5545,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1141,
-            "state_multiplier": 1.462052005
+            "state_multiplier": 1.45630524
         }
     },
     {
@@ -5554,7 +5554,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1142,
-            "state_multiplier": 1.239184807
+            "state_multiplier": 1.236335016
         }
     },
     {
@@ -5563,7 +5563,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1143,
-            "state_multiplier": 0.840790688
+            "state_multiplier": 0.838825308
         }
     },
     {
@@ -5572,7 +5572,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1144,
-            "state_multiplier": 1.723679457
+            "state_multiplier": 1.722783479
         }
     },
     {
@@ -5581,7 +5581,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1145,
-            "state_multiplier": 1.351164298
+            "state_multiplier": 1.348281241
         }
     },
     {
@@ -5590,7 +5590,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1146,
-            "state_multiplier": 1.446860257
+            "state_multiplier": 1.445035085
         }
     },
     {
@@ -5608,7 +5608,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1148,
-            "state_multiplier": 2.799901205
+            "state_multiplier": 2.796347319
         }
     },
     {
@@ -5617,7 +5617,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1149,
-            "state_multiplier": 1.290035711
+            "state_multiplier": 1.28712841
         }
     },
     {
@@ -5626,7 +5626,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1150,
-            "state_multiplier": 0.961397043
+            "state_multiplier": 0.957270245
         }
     },
     {
@@ -5635,7 +5635,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1151,
-            "state_multiplier": 1.456179691
+            "state_multiplier": 1.455065488
         }
     },
     {
@@ -5644,7 +5644,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1152,
-            "state_multiplier": 1.094728081
+            "state_multiplier": 1.092121605
         }
     },
     {
@@ -5653,7 +5653,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1153,
-            "state_multiplier": 1.225888972
+            "state_multiplier": 1.222574216
         }
     },
     {
@@ -5662,7 +5662,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1154,
-            "state_multiplier": 1.234394587
+            "state_multiplier": 1.232001756
         }
     },
     {
@@ -5671,7 +5671,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 301,
             "state": 1155,
-            "state_multiplier": 1.511411563
+            "state_multiplier": 1.505101959
         }
     },
     {
@@ -5680,7 +5680,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1100,
-            "state_multiplier": 1.471572984
+            "state_multiplier": 1.502564878
         }
     },
     {
@@ -5689,7 +5689,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1101,
-            "state_multiplier": 0.984093391
+            "state_multiplier": 0.988405829
         }
     },
     {
@@ -5698,7 +5698,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1102,
-            "state_multiplier": 1.287447471
+            "state_multiplier": 1.293722347
         }
     },
     {
@@ -5707,7 +5707,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1103,
-            "state_multiplier": 1.302996823
+            "state_multiplier": 1.312368229
         }
     },
     {
@@ -5716,7 +5716,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1104,
-            "state_multiplier": 1.110753606
+            "state_multiplier": 1.115503549
         }
     },
     {
@@ -5725,7 +5725,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1105,
-            "state_multiplier": 1.138026777
+            "state_multiplier": 1.143190379
         }
     },
     {
@@ -5734,7 +5734,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1106,
-            "state_multiplier": 0.934005812
+            "state_multiplier": 0.939093744
         }
     },
     {
@@ -5743,7 +5743,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1107,
-            "state_multiplier": 1.088298358
+            "state_multiplier": 1.094248694
         }
     },
     {
@@ -5752,7 +5752,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1108,
-            "state_multiplier": 1.311037062
+            "state_multiplier": 1.317188179
         }
     },
     {
@@ -5761,7 +5761,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1109,
-            "state_multiplier": 1.311419738
+            "state_multiplier": 1.334073196
         }
     },
     {
@@ -5770,7 +5770,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1110,
-            "state_multiplier": 1.001123062
+            "state_multiplier": 1.004840836
         }
     },
     {
@@ -5779,7 +5779,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1111,
-            "state_multiplier": 1.446756467
+            "state_multiplier": 1.45250777
         }
     },
     {
@@ -5788,7 +5788,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1112,
-            "state_multiplier": 1.134647335
+            "state_multiplier": 1.140358455
         }
     },
     {
@@ -5797,7 +5797,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1113,
-            "state_multiplier": 1.305518849
+            "state_multiplier": 1.311984248
         }
     },
     {
@@ -5806,7 +5806,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1114,
-            "state_multiplier": 1.150405514
+            "state_multiplier": 1.155744391
         }
     },
     {
@@ -5815,7 +5815,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1115,
-            "state_multiplier": 1.201742423
+            "state_multiplier": 1.207471921
         }
     },
     {
@@ -5824,7 +5824,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1116,
-            "state_multiplier": 1.38473561
+            "state_multiplier": 1.392099402
         }
     },
     {
@@ -5833,7 +5833,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1117,
-            "state_multiplier": 1.28899851
+            "state_multiplier": 1.315699851
         }
     },
     {
@@ -5842,7 +5842,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1118,
-            "state_multiplier": 0.982231439
+            "state_multiplier": 0.986613427
         }
     },
     {
@@ -5851,7 +5851,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1119,
-            "state_multiplier": 0.95038706
+            "state_multiplier": 0.955505522
         }
     },
     {
@@ -5860,7 +5860,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1120,
-            "state_multiplier": 0.748448494
+            "state_multiplier": 0.75196236
         }
     },
     {
@@ -5869,7 +5869,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1121,
-            "state_multiplier": 1.165212628
+            "state_multiplier": 1.171070121
         }
     },
     {
@@ -5878,7 +5878,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1122,
-            "state_multiplier": 0.994255567
+            "state_multiplier": 0.998777343
         }
     },
     {
@@ -5887,7 +5887,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1123,
-            "state_multiplier": 1.546781288
+            "state_multiplier": 1.582522001
         }
     },
     {
@@ -5896,7 +5896,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1124,
-            "state_multiplier": 1.384276126
+            "state_multiplier": 1.391120124
         }
     },
     {
@@ -5905,7 +5905,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1125,
-            "state_multiplier": 1.261618828
+            "state_multiplier": 1.26667071
         }
     },
     {
@@ -5914,7 +5914,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1126,
-            "state_multiplier": 1.289935155
+            "state_multiplier": 1.295565232
         }
     },
     {
@@ -5923,7 +5923,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1127,
-            "state_multiplier": 1.161827289
+            "state_multiplier": 1.167150332
         }
     },
     {
@@ -5932,7 +5932,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1128,
-            "state_multiplier": 1.039794579
+            "state_multiplier": 1.045091621
         }
     },
     {
@@ -5941,7 +5941,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1129,
-            "state_multiplier": 1.051159137
+            "state_multiplier": 1.056870252
         }
     },
     {
@@ -5950,7 +5950,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1130,
-            "state_multiplier": 1.098758562
+            "state_multiplier": 1.103293135
         }
     },
     {
@@ -5959,7 +5959,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1131,
-            "state_multiplier": 1.04162421
+            "state_multiplier": 1.046875016
         }
     },
     {
@@ -5968,7 +5968,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1132,
-            "state_multiplier": 1.269865044
+            "state_multiplier": 1.276230726
         }
     },
     {
@@ -5977,7 +5977,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1133,
-            "state_multiplier": 1.428370531
+            "state_multiplier": 1.434028728
         }
     },
     {
@@ -5986,7 +5986,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1134,
-            "state_multiplier": 1.179657492
+            "state_multiplier": 1.185931565
         }
     },
     {
@@ -5995,7 +5995,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1135,
-            "state_multiplier": 1.419691655
+            "state_multiplier": 1.426020893
         }
     },
     {
@@ -6004,7 +6004,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1136,
-            "state_multiplier": 1.102123663
+            "state_multiplier": 1.106446741
         }
     },
     {
@@ -6013,7 +6013,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1137,
-            "state_multiplier": 1.167712051
+            "state_multiplier": 1.174023853
         }
     },
     {
@@ -6022,7 +6022,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1138,
-            "state_multiplier": 0.859666187
+            "state_multiplier": 0.864012642
         }
     },
     {
@@ -6031,7 +6031,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1139,
-            "state_multiplier": 1.390019488
+            "state_multiplier": 1.420764362
         }
     },
     {
@@ -6040,7 +6040,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1140,
-            "state_multiplier": 1.287592432
+            "state_multiplier": 1.292863915
         }
     },
     {
@@ -6049,7 +6049,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1141,
-            "state_multiplier": 1.287029107
+            "state_multiplier": 1.295426995
         }
     },
     {
@@ -6058,7 +6058,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1142,
-            "state_multiplier": 1.253098468
+            "state_multiplier": 1.259204463
         }
     },
     {
@@ -6067,7 +6067,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1143,
-            "state_multiplier": 1.078281392
+            "state_multiplier": 1.08373453
         }
     },
     {
@@ -6076,7 +6076,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1144,
-            "state_multiplier": 1.004938526
+            "state_multiplier": 1.007722652
         }
     },
     {
@@ -6085,7 +6085,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1145,
-            "state_multiplier": 1.128315301
+            "state_multiplier": 1.134646953
         }
     },
     {
@@ -6094,7 +6094,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1146,
-            "state_multiplier": 1.033040724
+            "state_multiplier": 1.037394003
         }
     },
     {
@@ -6112,7 +6112,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1148,
-            "state_multiplier": 1.171560953
+            "state_multiplier": 1.174728047
         }
     },
     {
@@ -6121,7 +6121,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1149,
-            "state_multiplier": 1.180412903
+            "state_multiplier": 1.186104803
         }
     },
     {
@@ -6130,7 +6130,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1150,
-            "state_multiplier": 1.850609296
+            "state_multiplier": 1.857070996
         }
     },
     {
@@ -6139,7 +6139,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1151,
-            "state_multiplier": 0.766452445
+            "state_multiplier": 0.76951921
         }
     },
     {
@@ -6148,7 +6148,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1152,
-            "state_multiplier": 1.129480685
+            "state_multiplier": 1.134623878
         }
     },
     {
@@ -6157,7 +6157,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1153,
-            "state_multiplier": 1.244218276
+            "state_multiplier": 1.249756808
         }
     },
     {
@@ -6166,7 +6166,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1154,
-            "state_multiplier": 1.05256533
+            "state_multiplier": 1.058127582
         }
     },
     {
@@ -6175,7 +6175,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 302,
             "state": 1155,
-            "state_multiplier": 2.247017965
+            "state_multiplier": 2.253673563
         }
     },
     {
@@ -11886,7 +11886,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6000,
             "candidate": 300,
-            "answer_feedback": "Turtle Mitch seems almost frozen in fear at the thought of going against his dear leader, and looking into his cold dead gaze, you only see black. Any soul he had was stolen long ago, and so you get no support from him."
+            "answer_feedback": "Turtle Mitch seems almost frozen in fear at the thought of going against his dear leader, and looking into his cold, dead gaze, you only see black. Any soul he had was stolen long ago, and so you get no support from him."
         }
     },
     {
@@ -11904,7 +11904,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6002,
             "candidate": 300,
-            "answer_feedback": "John and you sit down at a small town bar in Northern Ohio, cracking jokes and having a good time. After an hour or so, he promises to you his firm unwavering support against <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span>."
+            "answer_feedback": "John and you sit down at a small-town bar in Northern Ohio, cracking jokes and having a good time. After an hour or so, he promises you his firm, unwavering support against <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span>."
         }
     },
     {
@@ -11913,7 +11913,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6003,
             "candidate": 300,
-            "answer_feedback": "You sit down with Lindsey, and you almost immediately tell every fiber in his being wants to join your crusade. You see it in his eyes that the soles of lead in his shoes have staked him to the ground, placing him in <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span>'s camp, not yours."
+            "answer_feedback": "You sit down with Lindsey, and you almost immediately tell him that every fiber in his being wants to join your crusade. You see it in his eyes that the soles of lead in his shoes have staked him to the ground, placing him in <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span>'s camp, not yours."
         }
     },
     {
@@ -11922,7 +11922,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6004,
             "candidate": 300,
-            "answer_feedback": "Abbott sees you for what you are; desperate. Begging on your knees, crawling for his support. However, he also sees his own re-election at a standstill, with storm clouds on the horizon. He nominates Will Hurd as the favorite son for Texas, a proud moderate."
+            "answer_feedback": "Abbott sees you for what you are: desperate. Begging on your knees, crawling for his support. However, he also sees his own re-election at a standstill, with storm clouds on the horizon. He nominates Will Hurd as the favorite son for Texas, a proud moderate."
         }
     },
     {
@@ -11931,7 +11931,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6005,
             "candidate": 300,
-            "answer_feedback": "Braun is hesitant at first, seeing you as untrustworthy, but your promise of being the chair of the Budget committee is enough to flip him to your side, securing Indiana and Ohio as in your column."
+            "answer_feedback": "Braun is hesitant at first, seeing you as untrustworthy, but your promise of being the chair of the Budget committee is enough to flip him to your side, securing Indiana and Ohio in your column."
         }
     },
     {
@@ -11949,7 +11949,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6007,
             "candidate": 300,
-            "answer_feedback": "Despite being a firm neo-con, Liz would rather fight for you than <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> and help secure the mountain west for you. It costs her a pretty penny, but she even convinces the Secretary of State to keep you on the ballot as the Republican nominee."
+            "answer_feedback": "Despite being a firm neo-con, Liz would rather fight for you than <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> and help secure the Mountain West for you. It costs her a pretty penny, but she even convinces the Secretary of State to keep you on the ballot as the Republican nominee."
         }
     },
     {
@@ -11958,7 +11958,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6008,
             "candidate": 300,
-            "answer_feedback": "The Devil speaks with a forked tongue...and the conduct of an alcoholic. You do not know what he drank, maybe he didn't at all, but his speech is incomprehensible. But, among the bigotry and hate, he makes one thing clear. He will run a third party campaign. God help us."
+            "answer_feedback": "The Devil speaks with a forked tongue...and the conduct of an alcoholic. You do not know what he drank, maybe he didn't at all, but his speech is incomprehensible. But, among the bigotry and hate, he makes one thing clear. He will run a third-party campaign. God help us."
         }
     },
     {
@@ -12021,7 +12021,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6015,
             "candidate": 300,
-            "answer_feedback": "Framing him as the anti-establishment choice seems silly, but, thanks to our friend the median voter, it weirdly works? Conservatives warm up a bit to him, and your polls rise a little."
+            "answer_feedback": "Framing him as the anti-establishment choice seems silly, but thanks to our friend, the median voter, it weirdly works? Conservatives warm up a bit to him, and your polls rise a little."
         }
     },
     {
@@ -12039,7 +12039,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6017,
             "candidate": 300,
-            "answer_feedback": "Isolationism hasn’t been an extremely popular policy with the party establishment, so seeing your rhetoric, will no doubt open their pocketbooks for you. Unfortunately, the MAGA vote continues to bleed."
+            "answer_feedback": "Isolationism hasn’t been an extremely popular policy with the party establishment, so seeing your rhetoric will no doubt open their pocketbooks for you. Unfortunately, the MAGA vote continues to bleed."
         }
     },
     {
@@ -12066,7 +12066,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6020,
             "candidate": 300,
-            "answer_feedback": "This would be a great strategy…if you hadn’t also ran with a third party not even 4 years ago. Sure, <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The reason we are in this mess\">Walker</span> may be a threat, but attacking the guy with only a 8% polling average isn’t working either."
+            "answer_feedback": "This would be a great strategy…if you hadn’t also run with a third party not even 4 years ago. Sure, <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The reason we are in this mess\">Walker</span> may be a threat, but attacking the guy with only a 8% polling average isn’t working either."
         }
     },
     {
@@ -12102,7 +12102,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6024,
             "candidate": 300,
-            "answer_feedback": "At a rally in New Bern, a woman in the crowd faints, very clearly sick. Photos go viral of you helping her onto stage as paramedics flood the scene. They call you a hero, you know better."
+            "answer_feedback": "At a rally in New Bern, a woman in the crowd faints, very clearly sick. Photos go viral of you helping her onto the stage as paramedics flood the scene. They call you a hero, you know better."
         }
     },
     {
@@ -12129,7 +12129,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6027,
             "candidate": 300,
-            "answer_feedback": "Your record in your home state is admirable, if a little silly to focus on considering you ran for Governor of New York in 2006, but considering they are both relatively popular governors, it gives you a boost."
+            "answer_feedback": "Your record in your home state is admirable, if a little silly to focus on, considering you ran for Governor of New York in 2006, but considering they are both relatively popular governors, it gives you a boost."
         }
     },
     {
@@ -12147,7 +12147,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6029,
             "candidate": 300,
-            "answer_feedback": "You travel to a bar in Iowa, where a group of MAGA hats are waiting for you outside. They call you every name in the book, but it is only when they mention Leslie that you demand they leave. It takes 4 advil just to calm the ensuing headache."
+            "answer_feedback": "You travel to a bar in Iowa, where a group of MAGA hats are waiting for you outside. They call you every name in the book, but it is only when they mention Leslie that you demand they leave. It takes 4 Advil just to calm the ensuing headache."
         }
     },
     {
@@ -12165,7 +12165,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6031,
             "candidate": 300,
-            "answer_feedback": "You spend 4 hours at a press conference with Miley, touring troops fighting at Husn. You see a soldier sitting on a bench, missing a leg and smiling. You head back to your tent soon after, the real weld banging at the door, begging to be let out."
+            "answer_feedback": "You spend 4 hours at a press conference with Miley, touring troops fighting at Husn. You see a soldier sitting on a bench, missing a leg and smiling. You head back to your tent soon after, the real Weld banging at the door, begging to be let out."
         }
     },
     {
@@ -12174,7 +12174,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6032,
             "candidate": 300,
-            "answer_feedback": "Giving peace a try quickly becomes a rallying cry among your supporters, as even republicans can see afghanistan going nowhere. The establishment figures, on the other hand, are less pleased. At the next fundraising meeting, Bush bitchslaps you."
+            "answer_feedback": "Giving peace a try quickly becomes a rallying cry among your supporters, as even republicans can see Afghanistan going nowhere. The establishment figures, on the other hand, are less pleased. At the next fundraising meeting, Bush bitchslaps you."
         }
     },
     {
@@ -12183,7 +12183,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6033,
             "candidate": 300,
-            "answer_feedback": "By Jove! A republican in THIS day and age supporting the Iran Nuclear Deal? The party bosses quickly tell you to cool your jets, and redirect the focus to other matters like COVID. You can feel the strings tighten as you dodge a question on CBS."
+            "answer_feedback": "By Jove! A republican in THIS day and age supporting the Iran Nuclear Deal? The party bosses quickly tell you to cool your jets and redirect the focus to other matters like COVID. You can feel the strings tighten as you dodge a question on CBS."
         }
     },
     {
@@ -12192,7 +12192,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6034,
             "candidate": 300,
-            "answer_feedback": "1989 called, they want their foreign policy back. <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> is quick to hit back, claiming he is “great friends with Putin” who has agreed to be a goody two shoes and not invade their neighbors. Love truly is blinding to the truth."
+            "answer_feedback": "1989 called, they want their foreign policy back. <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> is quick to hit back, claiming he is “great friends with Putin,” who has agreed to be a goody two-shoes and not invade their neighbors. Love truly is blinding to the truth."
         }
     },
     {
@@ -12201,7 +12201,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6035,
             "candidate": 300,
-            "answer_feedback": "A list of demands are presented by the man on the right, some guy named Foster. Akin to Martin Luther’s ninety-five thesis, you are asked to oppose everything from gay marriage to immigration. You try to say no, but there is no you anymore. Not anymore."
+            "answer_feedback": "A list of demands is presented by the man on the right, some guy named Foster. Akin to Martin Luther’s Ninety-five Theses, you are asked to oppose everything from gay marriage to immigration. You try to say no, but there is no you anymore. Not anymore."
         }
     },
     {
@@ -12246,7 +12246,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6040,
             "candidate": 300,
-            "answer_feedback": "Early on, the tour goes well, with enthusiastic, if distanced, crowds in Minnesota and Wisconsin. However, a scheduling error results in dual rallies occurring in Grand Rapids, with <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> holding a rally the same day. As the footage comes in, it’s clear that the president has the larger rally of the two."
+            "answer_feedback": "Early on, the tour goes well, with enthusiastic, if distant, crowds in Minnesota and Wisconsin. However, a scheduling error results in dual rallies occurring in Grand Rapids, with <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Offered peace, but gave us American Carnage\">Trump</span> holding a rally the same day. As the footage comes in, it’s clear that the president has the larger rally of the two."
         }
     },
     {
@@ -12255,7 +12255,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6041,
             "candidate": 300,
-            "answer_feedback": "It’s clear to everyone that a trip home is just what the doctor ordered, at least for your sake. Your rallies in Boston, Concord, and Albany are some of your most lively yet, and they end with a surprise endorsement from Mayor Walsh, citing your “strong work ethic”."
+            "answer_feedback": "It’s clear to everyone that a trip home is just what the doctor ordered, at least for your sake. Your rallies in Boston, Concord, and Albany are some of your liveliest yet, and they end with a surprise endorsement from Mayor Walsh, citing your “strong work ethic”."
         }
     },
     {
@@ -12273,7 +12273,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6043,
             "candidate": 300,
-            "answer_feedback": "The moment you say this, the talking heads on fox begin to rip into you, calling you a socialist, communist, and yapping about inflation. Even the party establishment are a little worried about getting this passed, but what do they know?"
+            "answer_feedback": "The moment you say this, the talking heads on fox begin to rip into you, calling you a socialist, communist, and yapping about inflation. Even the party establishment is a little worried about getting this passed, but what do they know?"
         }
     },
     {
@@ -12300,7 +12300,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6046,
             "candidate": 300,
-            "answer_feedback": "You do a photo shoot with some police officers in Minneapolis, one of which is later revealed to have been arrested for domestic violence in the past, giving you a black eye."
+            "answer_feedback": "You do a photo shoot with some police officers in Minneapolis, one of whom is later revealed to have been arrested for domestic violence in the past, giving you a black eye."
         }
     },
     {
@@ -12309,7 +12309,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6047,
             "candidate": 300,
-            "answer_feedback": "Republicans give each other worried glances as you visit the city, meeting with community organizers and attacking the president for his heavy-handed approach. At-least Minnesota approves of your showing up."
+            "answer_feedback": "Republicans give each other worried glances as you visit the city, meeting with community organizers and attacking the president for his heavy-handed approach. At least Minnesota approves of your showing up."
         }
     },
     {
@@ -12363,7 +12363,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6053,
             "candidate": 300,
-            "answer_feedback": "<span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Really doesn't want to be here.\">Nelson</span>, for much of the debate, has faded into the background, barely a glimmer in his eyes. You attack him for his age, questioning if he is truly fit to serve a four year term at the ripe old age of 87. He responds by lighting a joint while staring at you, and claiming he has his own methods of staying healthy."
+            "answer_feedback": "<span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Really doesn't want to be here.\">Nelson</span>, for much of the debate, has faded into the background, barely a glimmer in his eyes. You attack him for his age, questioning if he is truly fit to serve a four-year term at the ripe old age of 87. He responds by lighting a joint while staring at you and claiming he has his own methods of staying healthy."
         }
     },
     {
@@ -12372,7 +12372,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6054,
             "candidate": 300,
-            "answer_feedback": "<span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"DINO, wolf in sheep's clothing\">Manchin</span>, Jesus Christ, is that even him? You try to get a read on him, but all you read are jagged lines and blurred memories. You attack him for his voting with the president 87% of the time, claiming he is more conservative than you. The polls show that republicans agree with this statement wholeheartedly."
+            "answer_feedback": "<span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"DINO, wolf in sheep's clothing\">Manchin</span>, Jesus Christ, is that even him? You try to get a read on him, but all you read are jagged lines and blurred memories. You attack him for voting with the president 87% of the time, claiming he is more conservative than you. The polls show that republicans agree with this statement wholeheartedly."
         }
     },
     {
@@ -12426,7 +12426,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6060,
             "candidate": 300,
-            "answer_feedback": "The debate is truly a blur up to this point. You begin to shake, your head throbbs, your thoughts going down the drain. You watch as the president begins to falter, coughs once, and he falls. The bastard has COVID, and he’s not going down alone."
+            "answer_feedback": "The debate is truly a blur up to this point. You begin to shake, your head throbs, your thoughts going down the drain. You watch as the president begins to falter, coughs once, and falls. The bastard has COVID, and he’s not going down alone."
         }
     },
     {
@@ -12435,7 +12435,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6061,
             "candidate": 300,
-            "answer_feedback": "You, for the first time in so many months, feel peace. The veneer begins to melt, you close your eyes. Alas, it lasts only a moment. Your cage slams shut, and the light dissipates, the cracks in your facade on full display."
+            "answer_feedback": "You, for the first time in so many months, feel peace. The veneer begins to melt; you close your eyes. Alas, it lasts only a moment. Your cage slams shut, and the light dissipates, the cracks in your facade on full display."
         }
     },
     {
@@ -12489,7 +12489,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6067,
             "candidate": 300,
-            "answer_feedback": "But alas, it does. <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Trump 2.0, ask him to jump and he asks how high\">Hawley</span> tears him a new one, attacking him for being two faced and not truly standing for “conservative values”. His mind is left blank, unable to respond."
+            "answer_feedback": "But alas, it does. <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Trump 2.0, ask him to jump and he asks how high\">Hawley</span> tears him a new one, attacking him for being two-faced and not truly standing for “conservative values”. His mind is left blank, unable to respond."
         }
     },
     {
@@ -12498,7 +12498,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6068,
             "candidate": 300,
-            "answer_feedback": "How the fuck does the 90 something year old <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Also doesn't want to be here\">Gravel</span> run circles around everyone? Because that’s what he does. The man who can’t even run attacks all 3 sides for being corrupt, pointing to the pentagon papers. Ouch."
+            "answer_feedback": "How the fuck does the 90 something year old <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Also doesn't want to be here\">Gravel</span> run circles around everyone? Because that’s what he does. The man who can’t even run attacks all 3 sides for being corrupt, pointing to the Pentagon Papers. Ouch."
         }
     },
     {
@@ -12543,7 +12543,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6073,
             "candidate": 300,
-            "answer_feedback": "You meet with Bob Corker, Brian Kemp, and Roger Wicker as you travel through Jackson and Mobile, ending it in Atlanta. You are surprised to see the number of black voters supporting you."
+            "answer_feedback": "You meet with Bob Corker, Brian Kemp, and Roger Wicker as you travel through Jackson and Mobile, ending in Atlanta. You are surprised to see the number of black voters supporting you."
         }
     },
     {
@@ -12723,15 +12723,15 @@ campaignTrail_temp.jet_data = [{}
 
     e.multiple_endings = true;
     window.endingPicker = function (out, totv, aa, quickstats) {
-        if (quickstats[0] >= 500) return "<h3>Grettis Saga</h3><p>The Worker slammed his hammer against the steel, sparks showering the heathens that lay dormant below his feet. It was only a day, or perhaps a millennium, perhaps it had never even happened, no more. The Worker carved its face into the coin, each glance at the iron laid bare disjointed and unworthy. The Worker had sent mere mortals into The Summerland, and now there was no man left to forge his currency but itself. The Worker made haste, the glow of the iron works shining brighter than the hole left in his hellbound heart. He looked at the talent that he held in his palm, nails driven into the centre. It was not him, it was not. The face looked back at him, it mocked him, it was him. He threw the coin into salvation below, hands of the damned raised to catch. The Worker sighed, he had cheated at his game.</p><p>“If only I had the heart to strike down the wretched beast that has such broken free of my eternal gaze. If only I had the heart to damn He from his legion and lift his spirit into the stasis I call my home.” If nothing was worth living for it followed, didn’t it, that there was nothing worth dying for either, he pondered. And yet, despite the everlasting, all consuming, complete and total wish to be released from his existence, it stood. If only it had lived, if only He had died. If. It looked above at the heavens above, content to stand in hell. It felt the grace of the universe, the heat of the fire, the everlasting love held in the heart of mere mortals, those that had pleaded for its mercy and had been gifted the present of total knowledge. If you know everything, do you truly know nothing?</p><p>Thus it spoke, the poppies planted atop the thousand, the cavalry riding on the six-hundred, the albatross hung around the two-hundred, the seventy five blown awry at the tay, the chains bounding the François Bonivard. Thus it spoke, it spoke to thee. The Worker heard no word, but its message, loud and clear. He struck the iron forge once more, content to make another coin. Thus Spoke Zarathustra, “For he will never die, for he will never die.”</p>";
-        if (quickstats[0] >= 350) return "<h3>The Truest Self</h3><p>He cocked his eyes at the screen, showing not a sea of blood, but the garnering wave of blood which encompassed several states. Jesus had turned the water into wine. A miracle, was it? Was it really a sign of an incoming beggar. guised in the suit of splendor? Regardless, He didn't care. He knew that as time marched in order, unmoving and unmatched, he was purely nothing. He’s vanity wasn't in vain, it was for nothing at all. His life amounted to nothing.</p><p>He was so close to freedom from the world surrounding him, yet so far from being a part of history; being labeled as nothing but a one-trick pony if The Worker lost anyway. But he didn't care. He was condemned in this stupid, horrible body of human flesh, being condemned by all but living. \"They're calling you. I've wrote the spe-\"</p><p>“Please dear, no more, please no more of this,\" He said tiredly. \"Let me think in peace.\"  Horn looked confused and befuddled, but complied, \"Yes, sir. I'll be ready when you come.\" ...Now it's time to show your forsaken face to these people. Time to show The Worker you are not The Mask, not The Myth, not The Hubris, you are the truest form of what he did not have the heart to do. You are eternal. Thus Spoke Zarathustra, unsightly in its gaze, yet unknowing in its thought.</p>";
-        if (quickstats[0] >= 300) return "<h3>Hürtgen Forest, Passchendaele, Sedan</h3><p>Three men sat together among the rafters, watching the crowd roar with excitement. Not one of them spoke, not one of them drank, not one of them blinked. They sat in silence, sat in contempt, for the deity they had made was their own fault. The man to the right, feeling the hatred in his heart overcome, spoke, declaring he the true president.</p><p>“In the heart of The Man and The Mask I look down upon, I know I am right. There is no world in which the hollowed husk won. I survived the coup of my nation, it is I who should be up there, not he, not one” The rightward mast smiled smugly, his wretched grin toothless and tendrilled. The man to the left stayed silent, before raising his voice and raising his glass.</p><p>“In the mind of The Man and The Hubris I look down upon, I know I am right. The world as you know it is wretched and vile, and a clear disobedience to our order. You were struck by lightning and you claimed you struck fire. I was crushed by the weight of the hammer, to a point of which I did not want. I am the truest self, I am Man. It should be I in the hall, not you, not he, not one.” Both men glared brimstone, their words a never ending song. And yet, as the reprisal began, the man of the center spoke.</p><p>“In the soul of The Mask and The Hubris I look down upon, I know there is no right. The order you speak of is not order, it is not disorder, it is is. There can be no order without disorder, no disorder without order, and no world with the wretched wrath we call irony. You both claim the golden calf as your following, ignoring the reflection staring back at you. Neither of you have looked into yourself and declared yourself the true winner; only the parasite and the faithful. There is no victory; not without acceptance that you can be bested. Not I, not you, not he, not one.” Thus Spoke Zarathustra, not I, not you, not he, not one.</p>";
-        if (quickstats[0] >= 270) return "<h3>Veni, Vedi, Vici</h3><p>Veni, Vedi, Vici. Man, Mask, Hubris. Heart, Mind, and Soul. The three haloed heathens, stomach filled with wasps and bees, dragged alongside A Legion of Horribles. They each had had the helm, at least that is what they say, but they now are dragged through fire and brimstone, The Legion leading them to an uncertain fate. They were not alone, they were certainly not. They saw others, snarling, sickly legions dragging their own corpses along the lonesome road. Was it other men among mortals? Was it another trick by The Worker? None would say, none could. All they could do is coil their hearts and never their minds. The march of The Legion would go on, field and fountain, moor and mountain, following yon. The Man began to whittle, The Mask began to break, The Hubris began to see, He began to die. The light of an end faded, in its place nothing. And yet, He refused, and while the Ids began to fade, the He had only shone.</p><p>The Legion soon began to slow. They had dragged He the width of the earth, and He now saw what they wished for him to see. It was beautiful. It was silence, for once in his cursed existence. The Man, The Mask, The Hubris, they all spoke with vigor and continuity. But here? The carrying voices of his sickly ids were silent, replaced with only the sound of his rocky black heart beating in his chest. He carried the spear in his hand, dipped not in blood but in honey, and he carved it across his chest, Longinus eternal. He was not The Man, He was not The Mask, He was not The Hubris. He was He. He would live in a damned existence, then so he would live by his own hand, not The Man, not The Mask, not The Hubris. Thus Spoke Zarathustra, The Reverend Satchmo ready to beat the drums of war and the horns of peace.</p>";
-        if (quickstats[0] >= 250) return "<h3>A Legion of Horribles</h3><p>A Legion of Horribles, that is what surrounded The Man and The Mask. The cloth between them was thinning, waning. The Worker had torn the parts needed for both to survive, and now look at what was there. The Man was a hollow husk of what was, one who’d created a river out of their own misery, one who’d created a world of their own creation. The Mask was a bloated amalgamation of ego, one who had shot at the blessed creator that made it so. Jenkyll and Hyde both swore daggers, both swore they would swear allegiance to The Worker, hammer and steel, heel to toe. But, when he was told to pay their dues, he, in a sickly sense of irony, demanded the freedom they had naught had. No more. No more shall The Worker take such a fate from an array of heathens. He released his hammer from Pandora's Tool, and he began to strike the demons that he had attempted to save.</p><p>The Man and The Mask felt their soul be forced to intertwine again, but not evenly. The Worker had jammed a square peg into a circular hole, and what he had fused was no man, no mask, no he. It was Hubris. It was not human, but it was not foreign. It was not evil, but it held no good in its heart. It was not obedient, and yet it dared not disobey. It was Hubris. It simply was. The Legion of Horribles surrounded itself in Hubris, chanting the name it no longer was. It was not man, it was not myth, it was not legend. It was Hubris, and the Legion carried their name through the path walked before by The Man and The Myth. Thus Spoke Zarathustra, it was Hubris Manifest. Dragged together to see the mess they’d made.</p>";
-        if (quickstats[0] >= 200) return "<h3>The Irony of Mr. Hyde</h3><p>Jesus Wept. So did The Mask. It had been many days and many nights, he had walked the path The Man did not have the courage to walk. The Mask held beside him a spear, now used to sustain him as The Mask walked. The Mask had been told the walk would last 8 weeks, but it had been many more. He could not falter, he could not. As he walked, he met many men, many people, and…they smiled? The Mask could not understand why, could not understand how. Sometimes, The Mask would stop, and crowds upon crowds would arrive to hear the prophet speak. The nights wore on, and he felt the burdens of a parasite begin to take hold. The Mask did not care. The Mask yearned for the freedoms brought together by The Parasite. And so, he did not call The Worker, and he followed the lead The Parasite took.</p><p>Soon, the crowds began to grow. The crowd began to chant the name of The Mask, and he was given what The Man could not bestow. The musketball, dipped in the blood of the Lernaean Hydra. Told by the crowd, told by the ego, take aim at The Worker. The Parasite demanded he do so, demanded he free them of the chains that shackle him to the ground evermore. The Mask did not speak, he did not fear, he did not lead, he followed. And so, he took aim at the sun. The Mask felt the chains interwoven in his neck soon tighten with the force of a thousand sons.  The Mask had struck The Worker in the beating heart of the sky it held in such regard, the eternal flame out of mortal control. Thus Spoke Zarathustra, in their eternal wisdom, whom brings me to shame.</p>";
-        if (quickstats[0] >= 150) return "<h3>The Pity of Dr. Jenkyll</h3><p>The Man watched as The Mask began to blur. The Man was barely a smudge consumed by darkness and light, by heaven and hell, by all and nothing, darkness and light. The Ma, locked to hands and knees, began to push, began to tug, began to break. His tears began flowing, and they soon never stopped. The Man’s tears pooled at his feet, and they began to trickle downwards. The tears flowed for 40 days and 40 nights, and by the end, The Man was sure there were no tears left to cry. ‘There surely must have been a day which had not seemed so bleak’, The Man thought. But the memories of the past and the prospects of the future were stained in the miserable colors of pity. The Man looked at his shackles, the gaps in his chains seemed to have eyes, they blinked and followed his every move.</p><p>The Man looked at the world around him, dark as a torn out night. The Man looked at himself in the reflection of the tears that streamed out to form a river. The Man could not recognize himself. The Mask was a shriveled, yellowish complexion, watery eyes, straight black lips, lustrous flowing black hair, and pearly white teeth. The Man was not that. The Man was contrite, pale, with lips cracked like the mirrors he had shattered with his bloodied fist, pale faded hair, and jagged teeth from the monster The Man became. The Mask was unrepentant in his torment, despite it being many moons gone. Perhaps he too struggled to fill the shoes that were torn from his feet. Perhaps the mercy of The Worker had yet to fade, and this punishment was divine intervention. For now, he will lay, lay in the hole The Man dug for God. Thus Spoke Zarathustra, damned for its arrogance.</p>";
-        if (quickstats[0] >= 100) return "<h3>The Eternal Tapestry</h3><p>He split his soul in twain. That’s what The Man tried to tell himself. The Worker had taken the thread from his tapestry and pulled, picked, and prodded, until a second line had been formed, dancing, dangling in the wind. The Man could barely see, he could barely feel, he could barely form a thought, he could barely be. He felt as though the world  was his oyster, and it had been clamped down upon him. The Man looked at The Worker, its hammer gleaming in the absence of light. Low what laid in front of him was him, ragged, a permanent smile etched across its face.  Thus Spoke Zarathustra, evermore. “If you do not wish to bring your coins to market, then I shall for you ensure that a due is collected. Once such is collected, perhaps you may walk alongside it, not at the helm, not behind the wheel, but watching on.”</p><p>The Man and The Mask were two sides of the same wretched vile, sickly, twisted, hollow coin. The Man had no pride, for every ounce of pride had been torn from his being the moment The Worker saw the parasite. The Mask had no pity, for his soul had been cloned from what was already copied. The Mask snared his teeth, The Man hid his eyes, The Worker raised a toast. And as the darkness began to fade, and the eternal light shone, The Mask began to walk, waving his hand at the silent protest of The Man. “I shall return in a day, and I shall claim the throne you have disregarded. If it takes more than one, then may The Worker strike me down!” The man, chained to the ground, could do nothing but weep as the stitches on his mouth sewed his criticisms silent. Thus Spoke Zarathustra, silent in its glory.</p>";
-        if (quickstats[0] >= 50) return "<h3>Evermore and Evermore.</h3><p>Darkness can not exist without light. Darkness is not nothing, it is an absence, it is an absence of light. Without the light to lack, darkness would not be darkness, it would simply be nothing. He did not understand this concept, however simple it may be, and He attempted to fly his wings to the darkness, knowing full well that he lacked the light to sustain such a journey. And so, as he walked, spear in hand, he walked into the market, and his walls came tumbling down. He, worn and weary, tired and dreary, slumbered. He slept, he wept, he rested his eyes until there was no eye left to rest. He awoke many days later, his sword a humble trident, and his world as alien as Ridley Scott. Thus Spoke Zarathustra, at the eternal mercy of The Worker.</p><p>“A thousand years, a thousand more, for you’ve walked this wretched plane. Now you blow thy horn and hold thy hand. I have gifted you the gift of life, and you could not cash but one talent of silver. You’ve damned yourself, not I. Your light is your forge, your temple my word.”</p><p>He did not understand the language of The Worker, for it was beyond his comprehension, but He did know one thing, however bleak. He had walked a thousand miles, and no counterfeit had been sold. He had torn the only glue he had for a void that now consumes him. The eternal mercy of The Worker he once held in such regard turned into bitter anger, the bells doth toll into his court. With the years of burden piling forth, He unfurled his pistol, snarled his teeth, and shot at the sun with a gun. His one and only friend, the one who saved him from drowning, and he shot it. And yet, in his haste, he only loaded a single round. The musket ball, dipped in the blood of the Lernaean Hydra, missed. Thus Spoke Zarathustra, evermore and evermore.</p>";
-        return "<h3>Ivan Osokin</h3><p>He had walked this plane for many moons. He once had the same parasite he now swears to kill, and that parasite had told him the same thing; for he will never die. And so, although powerful, he attempted to climb the corporate ladder, The Parasite egging him on. And yet, the winds picked up, and the helm of the ship forced him into the depths below, leaving him a beggar.</p><p>He stumbled, he fought, he climbed, he begged for the power he once had, The Parasite egging him on, for he would never die. Soon, he came across an iron worker, hammer to steel. He begged the worker for forgiveness, to kill the wretched parasite. The Worker agreed, but had ordered He to walk every day, every night, until he could produce a counterfeit to fool the populace.</p><p>He had rolled every die, took every bow,  cashed his chips on every spot this world had to offer. He laughed at The Workers gamble, surely he could fool the people? But when he began to walk, he saw the looks of people pitying him, unfooled by his demeanour. He had only fooled himself.</p><p>Now, his feet, his soul, once nimble, laid bare and torn, unable to be soaked. There was no meaning in his life, there was no he, there was only his walk, shackle and chain keeping him forward. He wished to turn back, to beg The Worker to put back his parasite, but his swivel was no more. He walked an endless night, and he slept through a fleeting day, the order he held dear slowly seeping into the dirt left behind. The roses between the cracks, the thorns between the leaves, the leaves between his feet.  The leaves began to fall, and the leaves turned to snow. The snow turned to mud, and the mud turned to green. He did not age, He did not speak, He did not blink, for there was no he. Thus Spoke Zarathustra, “for he will never die, for he will never die.”</p>";
+        if (quickstats[0] >= 500) return "<h3>Grettis Saga</h3><p>The Worker slammed his hammer against the steel, sparks showering the heathens that lay dormant below his feet. It was only a day, or perhaps a millennium, perhaps it had never even happened, no more. The Worker carved its face into the coin; each glance at the iron laid bare disjointed and unworthy. The Worker had sent mere mortals into The Summerland, and now there was no man left to forge his currency but itself. The Worker made haste, the glow of the iron works shining brighter than the hole left in his hellbound heart. He looked at the talent that he held in his palm, nails driven into the centre. It was not him, it was not. The face looked back at him; it mocked him; it was him. He threw the coin into salvation below, hands of the damned raised to catch. The Worker sighed; he had cheated at his game.</p><p>“If only I had the heart to strike down the wretched beast that has such broken free of my eternal gaze. If only I had the heart to damn him from his legion and lift his spirit into the stasis I call my home.” If nothing was worth living for, it followed, didn’t it, that there was nothing worth dying for either, he pondered. And yet, despite the everlasting, all-consuming, complete, and total wish to be released from his existence, it stood. If only it had lived, if only He had died. If. It looked above at the heavens above, content to stand in hell. It felt the grace of the universe, the heat of the fire, the everlasting love held in the heart of mere mortals, those that had pleaded for its mercy and had been gifted the present of total knowledge. If you know everything, do you truly know nothing?</p><p>Thus it spoke, the poppies planted atop the thousand, the cavalry riding on the six-hundred, the albatross hung around the two-hundred, the seventy-five blown awry at the tay, the chains bounding the François Bonivard. Thus it spoke, it spoke to thee. The Worker heard no word, but its message, loud and clear. He struck the iron forge once more, content to make another coin. Thus Spoke Zarathustra, “For he will never die, for he will never die.”</p>";
+        if (quickstats[0] >= 350) return "<h3>The Truest Self</h3><p>He cocked his eyes at the screen, showing not a sea of blood, but the gathering wave of blood which encompassed several states. Jesus had turned the water into wine. A miracle, was it? Was it really a sign of an incoming beggar? Guised in the suit of splendor? Regardless, He didn't care. He knew that as time marched on, unmoving and unmatched, he was purely nothing. His vanity wasn't in vain; it was for nothing at all. His life amounted to nothing.</p><p>He was so close to freedom from the world surrounding him, yet so far from being a part of history, being labeled as nothing but a one-trick pony if The Worker lost anyway. But he didn't care. He was condemned in this stupid, horrible body of human flesh, being condemned by all but living. \"They're calling you. I've wrote the spe-\"</p><p>“Please, dear, no more, please no more of this,\" He said tiredly. \"Let me think in peace.\"  Horn looked confused and befuddled, but complied, \"Yes, sir. I'll be ready when you come.\" ...Now it's time to show your forsaken face to these people. Time to show The Worker you are not The Mask, not The Myth, not The Hubris, you are the truest form of what he did not have the heart to do. You are eternal. Thus Spoke Zarathustra, unsightly in its gaze, yet unknowing in its thought.</p>";
+        if (quickstats[0] >= 300) return "<h3>Hürtgen Forest, Passchendaele, Sedan</h3><p>Three men sat together among the rafters, watching the crowd roar with excitement. Not one of them spoke, not one of them drank, not one of them blinked. They sat in silence, sat in contempt, for the deity they had made was their own fault. The man to the right, feeling the hatred in his heart overcome, spoke, declaring himself the true president.</p><p>“In the heart of The Man and The Mask I look down upon, I know I am right. There is no world in which the hollowed husk won. I survived the coup of my nation; it is I who should be up there, not he, not one.” The rightward mast smiled smugly, his wretched grin toothless and tendrilled. The man to the left stayed silent before raising his voice and raising his glass.</p><p>“In the mind of The Man and The Hubris I look down upon, I know I am right. The world as you know it is wretched and vile, and a clear disobedience to our order. You were struck by lightning, and you claimed you struck fire. I was crushed by the weight of the hammer to a point I did not want. I am the truest self; I am Man. It should be I in the hall, not you, not he, not one.” Both men glared brimstone, their words a never-ending song. And yet, as the reprisal began, the man of the center spoke.</p><p>“In the soul of The Mask and The Hubris I look down upon, I know there is no right. The order you speak of is not order, it is not disorder, it is. There can be no order without disorder, no disorder without order, and no world with the wretched wrath we call irony. You both claim the golden calf as your following, ignoring the reflection staring back at you. Neither of you has looked into yourself and declared yourself the true winner; only the parasite and the faithful. There is no victory; not without acceptance that you can be bested. Not I, not you, not he, not one.” Thus Spoke Zarathustra, not I, not you, not he, not one.</p>";
+        if (quickstats[0] >= 270) return "<h3>Veni, Vedi, Vici</h3><p>Veni, Vedi, Vici. Man, Mask, Hubris. Heart, Mind, and Soul. The three haloed heathens, stomachs filled with wasps and bees, dragged alongside A Legion of Horribles. They each had had the helm, at least that is what they say, but they now are dragged through fire and brimstone, the Legion leading them to an uncertain fate. They were not alone; they were certainly not. They saw others, snarling, sickly legions dragging their own corpses along the lonesome road. Was it other men among mortals? Was it another trick by The Worker? None would say, none could. All they could do was coil their hearts and never their minds. The march of The Legion would go on, field and fountain, moor and mountain, following yon. The Man began to whittle, The Mask began to break, The Hubris began to see, He began to die. The light of an end faded; in its place, nothing. And yet, He refused, and while the Ids began to fade, He had only shone.</p><p>The Legion soon began to slow. They had dragged He the width of the earth, and He now saw what they wished for him to see. It was beautiful. It was silence, for once in his cursed existence. The Man, The Mask, The Hubris, they all spoke with vigor and continuity. But here? The carrying voices of his sickly id were silent, replaced with only the sound of his rocky black heart beating in his chest. He carried the spear in his hand, dipped not in blood but in honey, and he carved it across his chest, Longinus eternal. He was not The Man, He was not The Mask, He was not The Hubris. He was He. He would live in a damned existence, then so he would live by his own hand, not The Man, not The Mask, not The Hubris. Thus Spoke Zarathustra, The Reverend Satchmo ready to beat the drums of war and the horns of peace.</p>";
+        if (quickstats[0] >= 250) return "<h3>A Legion of Horribles</h3><p>A Legion of Horribles, that is what surrounded The Man and The Mask. The cloth between them was thinning, waning. The Worker had torn the parts needed for both to survive, and now look at what was there. The Man was a hollow husk of what was, one who’d created a river out of their own misery, one who’d created a world of their own creation. The Mask was a bloated amalgamation of ego, one who had shot at the blessed creator that made it so. Jenkyll and Hyde both swore daggers, both swore they would swear allegiance to The Worker, hammer and steel, heel to toe. But, when he was told to pay their dues, he, in a sickly sense of irony, demanded the freedom they had naught had. No more. No more shall The Worker take such a fate from an array of heathens. He released his hammer from Pandora's Tool, and he began to strike the demons that he had attempted to save.</p><p>The Man and The Mask felt their soul be forced to intertwine again, but not evenly. The Worker had jammed a square peg into a circular hole, and what he had fused was no man, no mask, no he. It was Hubris. It was not human, but it was not foreign. It was not evil, but it held no good in its heart. It was not obedient, and yet it dared not disobey. It was Hubris. It simply was. The Legion of Horribles surrounded itself with hubris, chanting the name it no longer was. It was not man, it was not myth, it was not legend. It was Hubris, and the Legion carried their name through the path walked before by The Man and The Myth. Thus Spoke Zarathustra, it was Hubris Manifest. Dragged together to see the mess they’d made.</p>";
+        if (quickstats[0] >= 200) return "<h3>The Irony of Mr. Hyde</h3><p>Jesus Wept. So did The Mask. It had been many days, and many nights, that he had walked the path The Man did not have the courage to walk. The Mask held beside him a spear, now used to sustain him as The Mask walked. The Mask had been told the walk would last 8 weeks, but it had been many more. He could not falter; he could not. As he walked, he met many men, many people, and…they smiled? The Mask could not understand why, could not understand how. Sometimes, The Mask would stop, and crowds upon crowds would arrive to hear the prophet speak. The nights wore on, and he felt the burdens of a parasite begin to take hold. The Mask did not care. The Mask yearned for the freedoms brought together by The Parasite. And so, he did not call The Worker, and he followed the lead The Parasite took.</p><p>Soon, the crowds began to grow. The crowd began to chant the name of The Mask, and he was given what The Man could not bestow. The musket ball, dipped in the blood of the Lernaean Hydra. Told by the crowd, told by the ego, take aim at The Worker. The Parasite demanded he do so, demanded he free them of the chains that shackle him to the ground evermore. The Mask did not speak, he did not fear, he did not lead, he followed. And so, he took aim at the sun. The Mask felt the chains interwoven in his neck soon tighten with the force of a thousand sons.  The Mask had struck The Worker in the beating heart of the sky it held in such regard, the eternal flame out of mortal control. Thus Spoke Zarathustra, in their eternal wisdom, which brings me to shame.</p>";
+        if (quickstats[0] >= 150) return "<h3>The Pity of Dr. Jenkyll</h3><p>The Man watched as The Mask began to blur. The Man was barely a smudge consumed by darkness and light, by heaven and hell, by all and nothing, darkness and light. The Ma, locked to hands and knees, began to push, began to tug, began to break. His tears began flowing, and they soon never stopped. The Man’s tears pooled at his feet, and they began to trickle downwards. The tears flowed for 40 days and 40 nights, and by the end, the Man was sure there were no tears left to cry. ‘There surely must have been a day which had not seemed so bleak,’ the man thought. But the memories of the past and the prospects of the future were stained in the miserable colors of pity. The Man looked at his shackles; the gaps in his chains seemed to have eyes, they blinked and followed his every move.</p><p>The Man looked at the world around him, dark as a torn-out night. The Man looked at himself in the reflection of the tears that streamed out to form a river. The Man could not recognize himself. The Mask had a shriveled, yellowish complexion, watery eyes, straight black lips, lustrous flowing black hair, and pearly white teeth. The Man was not that. The Man was contrite, pale, with lips cracked like the mirrors he had shattered with his bloodied fist, pale, faded hair, and jagged teeth from the monster The Man became. The Mask was unrepentant in his torment, despite it being many moons gone. Perhaps he, too, struggled to fill the shoes that were torn from his feet. Perhaps the mercy of The Worker had yet to fade, and this punishment was divine intervention. For now, he will lie, lay in the hole The Man dug for God. Thus Spoke Zarathustra, damned for its arrogance.</p>";
+        if (quickstats[0] >= 100) return "<h3>The Eternal Tapestry</h3><p>He split his soul in twain. That’s what The Man tried to tell himself. The Worker had taken the thread from his tapestry and pulled, picked, and prodded until a second line had been formed, dancing, dangling in the wind. The Man could barely see, he could barely feel, he could barely form a thought, he could barely be. He felt as though the world  was his oyster, and it had been clamped down upon him. The Man looked at The Worker, its hammer gleaming in the absence of light. Low, what lay in front of him was him, ragged, a permanent smile etched across his face.  Thus Spoke Zarathustra, evermore. “If you do not wish to bring your coins to market, then I shall for you ensure that a due is collected. Once such is collected, perhaps you may walk alongside it, not at the helm, not behind the wheel, but watching on.”</p><p>The Man and The Mask were two sides of the same wretched, vile, sickly, twisted, hollow coin. The Man had no pride, for every ounce of pride had been torn from his being the moment The Worker saw the parasite. The Mask had no pity, for his soul had been cloned from what was already copied. The Mask bared his teeth, The Man hid his eyes, The Worker raised a toast. And as the darkness began to fade, and the eternal light shone, The Mask began to walk, waving his hand at the silent protest of The Man. “I shall return in a day, and I shall claim the throne you have disregarded. If it takes more than one, then may The Worker strike me down!” The man, chained to the ground, could do nothing but weep as the stitches on his mouth sewed his criticisms silent. Thus Spoke Zarathustra, silent in its glory.</p>";
+        if (quickstats[0] >= 50) return "<h3>Evermore and Evermore.</h3><p>Darkness can not exist without light. Darkness is nothing; it is an absence, it is an absence of light. Without the light to lack, darkness would not be darkness; it would simply be nothing. He did not understand this concept, however simple it may be, and He attempted to fly his wings to the darkness, knowing full well that he lacked the light to sustain such a journey. And so, as he walked, spear in hand, he walked into the market, and his walls came tumbling down. He, worn and weary, tired and dreary, slumbered. He slept, he wept, he rested his eyes until there was no eye left to rest. He awoke many days later, his sword a humble trident, and his world as alien as Ridley Scott. Thus Spoke Zarathustra, at the eternal mercy of The Worker.</p><p>“A thousand years, a thousand more, for you’ve walked this wretched plane. Now you blow thy horn and hold thy hand. I have gifted you the gift of life, and you could not cash in but one talent of silver. You’ve damned yourself, not I. Your light is your forge, your temple my word.”</p><p>He did not understand the language of The Worker, for it was beyond his comprehension, but He did know one thing, however bleak. He had walked a thousand miles, and no counterfeit had been sold. He had torn the only glue he had for a void that now consumes him. The eternal mercy of The Worker he once held in such regard turned into bitter anger; the bells toll in his court. With the years of burden piling forth, He unfurled his pistol, snarled his teeth, and shot at the sun with a gun. His one and only friend, the one who saved him from drowning, and he shot it. And yet, in his haste, he only loaded a single round. The musket ball, dipped in the blood of the Lernaean Hydra, missed. Thus Spoke Zarathustra, evermore and evermore.</p>";
+        return "<h3>Ivan Osokin</h3><p>He had walked this plane for many moons. He once had the same parasite he now swears to kill, and that parasite had told him the same thing; for he will never die. And so, although powerful, he attempted to climb the corporate ladder, The Parasite egging him on. And yet, the winds picked up, and the helm of the ship forced him into the depths below, leaving him a beggar.</p><p>He stumbled, he fought, he climbed, he begged for the power he once had, the Parasite egging him on, for he would never die. Soon, he came across an iron worker, hammer to steel. He begged the worker for forgiveness to kill the wretched parasite. The Worker agreed, but had ordered him to walk every day, every night, until he could produce a counterfeit to fool the populace.</p><p>He had rolled every die, took every bow,  cashed his chips on every spot this world had to offer. He laughed at the workers' gamble; surely he could fool the people? But when he began to walk, he saw the looks of people pitying him, unfazed by his demeanour. He had only fooled himself.</p><p>Now, his feet, his soul, once nimble, lay bare and torn, unable to be soaked. There was no meaning in his life, there was no he, there was only his walk, shackle, and chain keeping him forward. He wished to turn back, to beg The Worker to put back his parasite, but his swivel was no more. He walked an endless night, and he slept through a fleeting day, the order he held dear slowly seeping into the dirt left behind. The roses between the cracks, the thorns between the leaves, the leaves between his feet.  The leaves began to fall, and the leaves turned to snow. The snow turned to mud, and the mud turned green. He did not age, He did not speak, He did not blink, for there was no he. Thus Spoke Zarathustra, “for he will never die, for he will never die.”</p>";
     };
 })();
