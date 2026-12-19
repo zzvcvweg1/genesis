@@ -73034,10 +73034,10 @@ campaignTrail_temp.answer_feedback_json = [
 ];
 
 //#startcode
-campaignTrail_temp.candidate_image_url = '/static/images/donald-trump-2020.jpg';
-campaignTrail_temp.running_mate_image_url = '/static/images/mike-pence-2020.jpg';
-campaignTrail_temp.candidate_last_name = 'Trump';
-campaignTrail_temp.running_mate_last_name = 'Pence';
+campaignTrail_temp.candidate_image_url = 'https://i.postimg.cc/MGwGX6Kr/weld-the-bell-eh.png';
+campaignTrail_temp.running_mate_image_url = 'https://i.postimg.cc/VLTrsPtm/wowz-4.png';
+campaignTrail_temp.candidate_last_name = 'Weld';
+campaignTrail_temp.running_mate_last_name = 'Flake';
 campaignTrail_temp.running_mate_state_id = '1113';
 //#endcode
 
