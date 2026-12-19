@@ -1,0 +1,357 @@
+campaignTrail_temp.global_parameter_json = [
+    {
+        "model": "campaign_trail.global_parameter",
+        "pk": 1,
+        "fields": {
+            "vote_variable": 1.125,
+            "max_swing": 0.12,
+            "start_point": 0.94,
+            "candidate_issue_weight": 10,
+            "running_mate_issue_weight": 3,
+            "issue_stance_1_max": -0.71,
+            "issue_stance_2_max": -0.3,
+            "issue_stance_3_max": -0.125,
+            "issue_stance_4_max": 0.125,
+            "issue_stance_5_max": 0.3,
+            "issue_stance_6_max": 0.71,
+            "global_variance": 0.01,
+            "state_variance": 0.005,
+            "question_count": 25,
+            "default_map_color_hex": "#C9C9C9",
+            "no_state_map_color_hex": "#999999"
+        }
+    }
+]
+
+
+campaignTrail_temp.election_json = [
+    {
+        "model": "campaign_trail.election",
+        "pk": 21,
+        "fields": {
+            "year": 2020,
+            "summary": "<p><hr><b>It was once said that our lord created this earth in 6 days. Six days is all it took to make the heavens, the oceans, the air, the trees. </b> It only took 8 days for America to destroy it. Maybe it was the unpopular invasion of Syria, the backroom deals, the weeks-long riots that struck DC, the lackluster response to COVID, or maybe it was because the dear leader was old and fat. Whatever the case, it had been destroyed, and now 4 men stand to take the broken throne. Would it be the spirit who was stripped of his wings and left to roam his own mind, the maverick who fell from grace after tripping from the line he toed, the fool who played the fiddle against the devil and lost it all, or the saint who stands on a throne of skulls and lies?",
+            "image_url": "https://i.postimg.cc/rpmbmdD7/Untitled-design-35.png",
+            "winning_electoral_vote_number": 270,
+            "advisor_url": "https://i.postimg.cc/ry7TKRt7/bill-weld-filing-1573656099.png",
+            "recommended_reading": "<ul>\n<li><a href=https://www.chicagotribune.com/opinion/editorials/ct-edit-chicago-tribune-biden-endorsement-20200925-lnyxsb5qvrftnjjmj3rnzj33jy-story.html>Our Case For Joe Biden</a></li>\n<li><a href=https://nationalinterest.org/feature/case-trump-166808>The Case For Trump</a></li>\n<li><a href=https://www.npr.org/2020/11/18/935730100/how-biden-won-ramping-up-the-base-and-expanding-margins-in-the-suburbs>How Biden Won: Ramping Up The Base And Expanding Margins In The Suburbs</a></li>\n<li><a href=https://www.prospectmagazine.co.uk/politics/donald-trump-joe-biden-us-election-almost-win-votes-concede>Why Did Trump Almost Win?</a></li>\n<li><a href=https://www.hoover.org/research/no-evidence-voter-fraud-guide-statistical-claims-about-2020-election>No Evidence For Voter Fraud: A Guide To Statistical Claims About The 2020 Election</a></li>\n</ul>",
+            "has_visits": 1,
+            "no_electoral_majority_image": "https://www.jetsimon.com/public/static/images/2012-no-majority.jpg",
+            "creator": "Dan Bryan",
+            "display_year": "2020: Genesis"
+        }
+    }
+]
+
+
+campaignTrail_temp.candidate_json = [
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 300,
+        "fields": {
+            "first_name": "Bill",
+            "last_name": "Weld",
+            "election": 21,
+            "party": "Liberal Republican",
+            "state": "Massachusetts",
+            "priority": 1,
+            "description": "<p><hr><b>This was not Bill Weld.</b> \n<p>The Bill Weld of the past was a strong, courageous man who worked with Democrats, gave you meaningful reform, the last bastion of liberal republicanism. The Man staring at Weld in the mirror was not that. On the surface, you are the same. However, just like the cracks on the sidewalk, this pathetic thin veneer has holes. Going past the skin, into the pith of his cold beating heart, you see yourself for what you truly are. Freakish and Dismal, Hollow and Bleak. You are not the fighter of the common man you once were, you see someone who betrayed everything to stand where you are, and where has it gotten you? Pitiful. That was the man you saw in the mirror. Soon, your phone goes off, it's Jennifer, you're up on stage in five. You look back at yourself, and you feel a forced smile creep across your face. Like Pagliacci once before you, <i><b>the show must go on.</b></i>\n",
+            "color_hex": "#b41873",
+            "secondary_color_hex": "#90C0FF",
+            "is_active": 1,
+            "image_url": "https://i.postimg.cc/MGwGX6Kr/weld-the-bell-eh.png",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": "",
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 301,
+        "fields": {
+            "first_name": "Joe",
+            "last_name": "Manchin",
+            "election": 21,
+            "party": "Conservative Democrat",
+            "state": "West Virginia",
+            "priority": 2,
+            "description": "<p><hr><b> It started with a single spark.</b> Joe Manchin used to be a nobody, a run of the mill conservative. But the more he stood on his principles, the less his friends stood to trust him. He was no Robert Byrd, he wanted to make his share and leave. Unfortunately, irony has a sick sense of humor. He had failed to qualify for the 8th debate, the only one to fail. He sat in his hotel room, watching the zealots spew their bile live on air. Each uncaring figure, happy to buy off their beliefs, spoke to the public, the cowards. It was the 40th minute, an argument had formed between two of the leftists, then, suddenly something went wrong, there was an orange glow, and the cameras went dark. The talking heads began to speak, just a camera outage, nothing to see here. But it wasn't. The details weren't clear, it frankly doesn't matter to you, but a spark had formed from the spotlights, and it had caused a fire. Every single one laid dead, everyone but you. Now, the dead and the gone tightening the albatross around your neck, you ride into the valley of death, the corpses of the 600 carrying you on their shoulders.\n",
+            "color_hex": "#1880b4",
+            "secondary_color_hex": "#FFA0A0",
+            "is_active": 1,
+            "image_url": "https://i.postimg.cc/wxwRPmTz/whoishe-1.png",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": "",
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 302,
+        "fields": {
+            "first_name": "Donald",
+            "last_name": "Trump",
+            "election": 21,
+            "party": "Populist Independent",
+            "state": "Florida",
+            "priority": 3,
+            "description": "<p><hr><b>Is this even real? Am I just a figment of my own imagination, watching myself doing these worthless acts? </b> Everything, just falling to ash in the entirety of my life?  I've died, and this is me crossing the River Styx into the Underworld. It all makes sense. His hideous, bulging parasite has done nothing but leech on him for the past few years. But this parasite demands him to keep going. And going. And going until he gets what he wants. However, there is a method to this insanity; this utter and complete madness.  With the illegal Mexicans crossing into the border, them and the rapists, them and all the illegals flooding this country. They don't want me. I'm done. All from being the funny guy who gives you job tips to nothing but an insufferable, hated piece of living flesh. What other explanation could there be..? None. Nothing. You're nothing but a loser. You must win. to tell America you care about nothing but yourself and yourself only. These fools won't understand you are the modern Sisyphus. This period of eternal torment is coming to an end soon, and I'm the one who will help you. I'm your parasite.\n",
+            "color_hex": "#720a8f",
+            "secondary_color_hex": "#FFFFC0",
+            "is_active": 1,
+            "image_url": "https://i.postimg.cc/GhMPkfsN/trumpidumpy.png",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": "",
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 303,
+        "fields": {
+            "first_name": "Willie",
+            "last_name": "Nelson",
+            "election": 21,
+            "party": "High as a Kite Independent",
+            "state": "Texas",
+            "priority": 4,
+            "description": "<p><hr>Have you ever died in a nightmare? Woke up surprised you hadn't earned your fate? Willie Nelson has. Every day, he wakes up, enjoys his morning coffee while watching the sun rise. Then, he goes on about his day as a regular joe. However, Willie Nelson is anything but ordinary. He's the greatest thing to happen to the south in decades, and his star power is immense. You would think a titan of the genre would have his ego consume him. Fortunately, Willie Nelson refuses to be its host. He's humble and he wants to spread his joy. <br>So when Governor Walker reached out for an independent run, Willie Nelson, out of the want to do good, agreed. It seemed like a good fit, a moderate and a progressive, ready to take on the two party system. Then, just as it had begun, <b><i> Walker was gone. Just like so many others in Alaska, his aircraft had crashed.</i></b> <br>Now? Willie Nelson was forced to carry the flame, and oh boy, was Willie Nelson trying to smother it. He endorsed everyone, anyone, and yet, it became clear he was out of time. And so, Nelson will carry the torch he had been forced into taking, his southern charm blowing the embers far. \n",
+            "color_hex": "#3f8f0a",
+            "secondary_color_hex": "#A1FFA1",
+            "is_active": 1,
+            "image_url": "https://i.postimg.cc/bJ3rK78P/nels.png",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": "",
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 304,
+        "fields": {
+            "first_name": "Jeff",
+            "last_name": "Flake",
+            "election": 21,
+            "party": "Moderate Republican",
+            "state": "Arizona",
+            "priority": 5,
+            "description": "",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": "#90C0FF",
+            "is_active": 0,
+            "image_url": "https://i.postimg.cc/VLTrsPtm/wowz-4.png",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": "<p><hr>There is a dark, dank, dismal disgusting place. Deep in the beating heart of Washington DC. It holds no statement and yet its voice is louder than the chorus of the people banging on its gates, begging for change. <p>The beating heart is rotted to its core, and yet there has been no attempt for a transplant, and so they sit, letting the rot spread until the host dies. Jeff Flake was no surgeon, no politician, and yet he attempted to fight the rot spreading in DC, but when he took his swing, the strings of life forcefully drove him out of the winds of change and into the dark depths of uncertainty; one of Nirvana, and one of Tartarus. \n<p>But now, 2 years later, Flake, smoke in one hand and pistol in his right, has joined Weld to destroy the uniparty or he shall die trying.\n",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 309,
+        "fields": {
+            "first_name": "Jon",
+            "last_name": "Bel Edwards",
+            "election": 21,
+            "party": "Conservative Democrat",
+            "state": "Louisiana",
+            "priority": 10,
+            "description": "",
+            "color_hex": "#FF0000",
+            "secondary_color_hex": "#FFA0A0",
+            "is_active": 0,
+            "image_url": "https://i.postimg.cc/9F40ngnk/belly-bang.png",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": "<hr>There are three things that are certain in life. <b>Death, Taxes, and the DNC fucking things up for everyone. </b><br><br>The nomination was akin to the siege of Troy, with Bel Edwards pioneering the ascent of conquering the ancient lands of Pontus and Troad. He was a right hand man. Lenin with Stalin, Marx with Engels, and Manchin with him. Manchin didn't want this. He encouraged, demanded, pleaded, got on his knees and begged for the delegates to pick his preferred candidate, Wolf, but, out of stubbornness or spite, the delegates went to another man. Governor Edwards was an enigma. Winning in a red year against a womanizer, he has risen the ranks to become one of the few remaining Conservative Democrats, a fact that will no doubt take 5 years off Carville's life. He's not your preferred choice, he's not even in your top five, and you are 100% sure he was nominated just to mess with you, but it doesn't matter. Perhaps you can make the best out of a broken situation?\n",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 311,
+        "fields": {
+            "first_name": "Josh",
+            "last_name": "Hawley",
+            "election": 21,
+            "party": "Populist Independent",
+            "state": "Missouri",
+            "priority": 12,
+            "description": "",
+            "color_hex": "#FFFF00",
+            "secondary_color_hex": "#FFFFC0",
+            "is_active": 0,
+            "image_url": "https://i.postimg.cc/FKXYcbGD/cultureqar-1.png",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": "<p><hr><h4>Step right up folks, and come get yourself a meaty fill of the most toxic, noxious, obnoxious, disgusting shit in the world! How vile can you be?</h4><p> Josh Hawley lives on that motto. He won by besting Goliath with only arrow and rock, and quickly rose the ranks to become known as Mini Trump. This is not an unfair assessment, as he shares Trump’s parasite feasting on his every mood, but he takes in a flair no republican would dream of; support for unions. Anti-Trust, Pro Worker, he’s exactly what Trump needs, a good puppet to tap into his working class base while they make deals behind the scenes.\n",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 50006,
+        "fields": {
+            "first_name": "Mike",
+            "last_name": "Gravel",
+            "election": 21,
+            "party": "Progressive Independent",
+            "state": "Alaska",
+            "priority": 1,
+            "description": "<p><hr>Nelson sat on the ledge of his balcony, the sun had begun to set over the ranch, the beautiful orange glow smothering everything around him. Mike Gravel sat next to him, his hair white as snow. He was old, visibly frail, but there was a light in his eyes that wouldn't go out no matter what. You hand him another glass, he accepts, and after a long silence, he speaks. <br>“There’s a lot of people you could have asked. Hunt, Ventura, Amash, Turner, why me? I’m not exactly healthy, and I’m not getting any younger.” “Well Mike, I know you ran for president-” “I wasn't exactly in it to win, I ran to give the youngins a voice.” <br>You look at him, and you can't help but laugh a bit. The man who helped bring down the Nixon Administration, warrior for the young, and he didn't want to win? “In that case, I think we’ll get along quite nicely. There's an untapped market of young people out there who want <i>you</i> in the office, and I think they have the right idea. What do you say Mike, how about one final ride?” <br><center>He looks at you for a while, and, after a pause, reaches his hand out and shakes it.</center>\n\n",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": "<p><hr>Nelson sat on the ledge of his balcony, the sun had begun to set over the ranch, the beautiful orange glow smothering everything around him. Mike Gravel sat next to him, his hair white as snow. He was old, visibly frail, but there was a light in his eyes that wouldn't go out no matter what. You hand him another glass, he accepts, and after a long silence, he speaks. <br>“There’s a lot of people you could have asked. Hunt, Ventura, Amash, Turner, why me? I’m not exactly healthy, and I’m not getting any younger.” “Well Mike, I know you ran for president-” “I wasn't exactly in it to win, I ran to give the youngins a voice.” <br>You look at him, and you can't help but laugh a bit. The man who helped bring down the Nixon Administration, warrior for the young, and he didn't want to win? “In that case, I think we’ll get along quite nicely. There's an untapped market of young people out there who want <i>you</i> in the office, and I think they have the right idea. What do you say Mike, how about one final ride?” <br><center>He looks at you for a while, and, after a pause, reaches his hand out and shakes it.</center>\n\n",
+            "candidate_score": 1,
+            "running_mate": true
+        }
+    }
+]
+
+
+campaignTrail_temp.running_mate_json = [
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 200,
+        "fields": {
+            "candidate": 300,
+            "running_mate": 304
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 144534,
+        "fields": {
+            "candidate": 301,
+            "running_mate": 309
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 138030,
+        "fields": {
+            "candidate": 302,
+            "running_mate": 311
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 140986,
+        "fields": {
+            "candidate": 303,
+            "running_mate": 50006
+        }
+    }
+]
+
+
+campaignTrail_temp.credits = "The Genesis Team"
+
+
+campaignTrail_temp.opponents_default_json = [
+    {
+        "election": 21,
+        "candidates": [
+            300,
+            301,
+            302,
+            303
+        ]
+    }
+]
+
+
+campaignTrail_temp.opponents_weighted_json = [
+    {
+        "election": 21,
+        "candidates": [
+            300,
+            301,
+            302,
+            303
+        ]
+    }
+]
+
+
+campaignTrail_temp.temp_election_list = [
+    {
+        "id": 21,
+        "year": 2020,
+        "is_premium": 0,
+        "display_year": "2020: Genesis"
+    }
+]
+
+
+jet_data = {
+    "headerColor": "#2e1233",
+    "windowColor": "#100102",
+    "containerColor": "#703d70",
+    "innerWindowColor": "#af88b9",
+    "bannerImageUrl": "https://i.postimg.cc/jdBgrR9q/MConverter-eu-10101-(2).gif",
+    "backgroundImageUrl": "https://i.postimg.cc/449M2LmW/b3800b27-568c-4988-9e69-25bbd5717f39-570.jpg",
+    "endingTextColor": "#000000",
+    "customQuote": "\"In the beginning, God created the heavens and the earth.\"",
+    "gameTitle": "Genesis 1:1"
+}
+
+
+//#startcode
+
+
+
+
+corrr = '\n              <h2>Genesis 1:1</h2><font id="wittyquote" size="4" color="white"><em>"In the beginning, God created the heavens and the earth."</em></font>\n            ';
+
+
+
+
+nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#2e1233";
+
+
+nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#100102";
+
+
+document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
+
+
+$("#game_window")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_window;
+
+
+$(".container")[0].style.backgroundColor = "#703d70";
+
+
+document.getElementById("header").src = "https://i.postimg.cc/jdBgrR9q/MConverter-eu-10101-(2).gif";
+
+
+document.body.background = "https://i.postimg.cc/449M2LmW/b3800b27-568c-4988-9e69-25bbd5717f39-570.jpg";
+
+
+document.head.innerHTML += "<style>#results_container {color:#000000;} .inner_window_w_desc {background-color:#af88b9!important;}</style>";
+
+
+//#endcode
