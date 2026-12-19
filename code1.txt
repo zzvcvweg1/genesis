@@ -354,7 +354,7 @@ document.body.background = "https://i.postimg.cc/449M2LmW/b3800b27-568c-4988-9e6
 document.head.innerHTML += "<style>#results_container {color:#000000;} .inner_window_w_desc {background-color:#af88b9!important;}</style>";
 
 
-document.head.innerHTML += "<style>.campaign_trail_start_emphasis {background-color:#af88b9;} #overall_result h3, #state_info h3 {background-color:#703d70; color:#FFFFFF;} #overall_result, #state_info {background-color:#efe6f1; color:#000000;} #overall_result_container {background-color:#af88b9;} #menu_container {background-color:#af88b9!important;} #map_container {background-color:#f4eef6;}</style>";
+document.head.innerHTML += "<style>.campaign_trail_start_emphasis {background-color:#af88b9;} #overall_result h3, #state_info h3 {background-color:#703d70; color:#FFFFFF;} #overall_result, #state_info {background-color:#efe6f1; color:#000000;} #overall_result_container {background-color:#100102;} #menu_container {background-color:#100102!important;} #map_container {background-color:#f4eef6;}</style>";
 
 
 //#endcode
